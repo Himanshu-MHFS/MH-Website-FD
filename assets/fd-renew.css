@@ -1,0 +1,24 @@
+/* Documents, Renewal and Maturity guide */
+.rn-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:1040px;margin:14px 0 22px;align-items:stretch}
+.rn-card{position:relative;padding:26px 22px 14px;border:1px solid #E5DCCC;border-radius:16px;background:#fff;box-shadow:3px 3px 0 rgba(22,32,91,.07);overflow:hidden}
+.rn-card::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:#FF4A00}
+.rn-card--pay::before{background:#16205B}
+.rn-card__tag{display:inline-block;margin-bottom:8px;padding:3px 10px;border-radius:999px;background:#FFF1EA;color:#C93A00;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.rn-card--pay .rn-card__tag{background:#E8EAF5;color:#16205B}
+.sr-content .rn-card h3{margin:0 0 10px;font-size:26px}
+.rn-card p,.rn-card li{font-size:15.5px;line-height:1.5}
+.rn-card ul{padding-left:20px}
+.rn-sub{display:grid;gap:10px;margin:0 0 14px}
+.rn-sub>div{padding:12px 14px;border-radius:10px;background:#FFF1EA;border-left:4px solid #FF4A00}
+.rn-sub b{display:block;margin-bottom:4px;color:#0C1240}
+.rn-sub span{display:block;font-size:14.5px;line-height:1.5;color:#0C1240}
+.sr-content p.rn-note{max-width:880px;padding:12px 16px;border-radius:10px;background:#FFF1EA;border-left:4px solid #FF4A00;font-size:15px;line-height:1.5}
+.sr-content .rn-check{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:1040px;margin:12px 0 8px;padding:0}
+.rn-check li{position:relative;margin:0;padding:14px 14px 14px 52px;border:1px solid #E5DCCC;border-radius:12px;background:#fff;font-size:15px;line-height:1.5}
+.rn-check li::before{content:"";position:absolute;left:14px;top:16px;width:24px;height:24px;border-radius:50%;background:#FF4A00}
+.rn-check li::after{content:"";position:absolute;left:23px;top:20px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.rn-check strong{display:block;color:#0C1240}
+@media (max-width:860px){.rn-opts,.sr-content .rn-check{grid-template-columns:1fr}}
+/* wider reading width than the site default (66ch), to match the cards and tables on this page */
+.sr-content>p,.sr-content>ul,.sr-content>h3{max-width:1040px}
+.sr-content li{max-width:1040px}

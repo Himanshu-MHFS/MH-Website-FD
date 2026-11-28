@@ -1,0 +1,381 @@
+/* ==========================================================================
+   fd-ref.css: Fixed Deposit pages in the MoneyHoney application's design language
+   --------------------------------------------------------------------------
+   Reference: the logged-in application (localhost:4200), values measured live.
+   - Inter only; headings 600; navy #16205B is the action colour.
+   - White / #F6F9FC surfaces, 1px #E0E6F0 hairlines, soft shadows.
+   - Radius: 6px controls, 8px control groups, 16px cards, full only for status badges.
+   - Orange #FF4A00 is an accent on dark bands only (as on the app's sign-in panel).
+   Scope: linked LAST on the 20 FD pages; every rule sits under body.fd-ref.
+   Remove the <link> and the body class to restore the original design.
+   No text, markup structure, JavaScript or shared stylesheet is changed.
+   ========================================================================== */
+
+/* ===== 1. Tokens =========================================================== */
+body.fd-ref{
+  /* Application tokens */
+  --fd-navy:#16205B; --fd-navy-hover:#1A2870; --fd-navy-pressed:#0E1329; --fd-navy-2:#2A43A0; --fd-navy-300:#7C88D2;
+  --fd-ink:#0C1228; --fd-tint:#F0F1FF; --fd-tint-50:#FAFBFF; --fd-light:#D1D6FF;
+  --fd-accent:#FF4A00;
+  --fd-text:#1A1F36; --fd-text-2:#3C4257; --fd-label:#525F7F; --fd-muted:#5B6577;
+  --fd-app:#F6F9FC; --fd-border:#E0E6F0; --fd-border-subtle:#EDF2F7; --fd-border-strong:#B9C8E0;
+  --fd-success:#067647; --fd-success-bg:#ECFDF3; --fd-success-border:#ABEFC6;
+  --fd-r-ctl:6px; --fd-r-grp:8px; --fd-r-card:16px; --fd-r-pill:9999px;
+  --fd-shadow:0 1px 2px rgba(26,31,54,.04),0 6px 16px -10px rgba(26,31,54,.12);
+  --fd-shadow-lift:0 12px 28px -14px rgba(22,32,91,.30);
+  --fd-focus:0 0 0 3px rgba(22,32,91,.22);
+  --fd-grad:linear-gradient(135deg,#0C1228 0%,#16205B 62%,#1E2C80 100%);
+  --fd-dots:radial-gradient(rgba(255,255,255,.04) 1.2px,transparent 1.4px) 0 0/22px 22px;
+
+  /* sunrise.css tokens, re-pointed */
+  --sr-navy:#16205B; --sr-ink:#0C1228; --sr-navy-70:#2A43A0; --sr-navy-40:#7C88D2; --sr-navy-20:#D1D6FF; --sr-mist:#F0F1FF;
+  --sr-orange:#2A43A0; --sr-orange-light:#3A55B8; --sr-orange-soft:#7C88D2; --sr-ember:#2A43A0;
+  --sr-honey:#F0F1FF; --sr-honey-light:#FAFBFF;
+  --sr-paper:#FFFFFF; --sr-sand:#F6F9FC; --sr-card:#FFFFFF; --sr-card-grey:#F6F9FC;
+  --sr-text:#1A1F36; --sr-text-2:#3C4257; --sr-muted:#525F7F; --sr-rule:#E0E6F0; --sr-rule-2:#D5DCEA;
+  --sr-grad-navy:var(--fd-grad); --sr-grad-midnight:var(--fd-grad); --sr-grad-sunrise:linear-gradient(180deg,#F0F1FF 0%,#FFFFFF 100%);
+  --sr-shadow-short:var(--fd-shadow); --sr-shadow-tile:var(--fd-shadow); --sr-shadow-drop:var(--fd-shadow-lift);
+  --sr-r-btn:6px; --sr-r-input:6px; --sr-r-card:16px; --sr-r-panel:16px; --sr-r-media:16px;
+
+  /* mh.css tokens, re-pointed */
+  --font-family-display:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-family-body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --color-brand:#16205B; --color-brand-2:#2A43A0; --color-ink:#0C1228;
+  --color-brand-hover:#1A2870; --color-brand-pressed:#0E1329; --color-brand-dark:#0C1228; --color-brand-secondary:#2A43A0;
+  --color-brand-300:#7C88D2; --color-brand-light:#D1D6FF; --color-brand-tint-200:#EAECFF; --color-brand-tint:#F0F1FF; --color-brand-tint-50:#FAFBFF;
+  --color-honey:#F0F1FF; --color-wash:#F6F9FC; --color-band:#F6F9FC; --color-fill:#F0F4F8;
+  --color-text-primary:#1A1F36; --color-text-deep:#1A1F36; --color-text-secondary:#3C4257; --color-text-strong:#1A1F36;
+  --color-text-cool:#525F7F; --color-text-muted:#525F7F; --color-placeholder:#5B6577;
+  --color-surface-page:#FFFFFF; --color-surface-app:#F6F9FC; --color-surface-elevated:#EEF3F8; --color-surface-muted:#F6F9FC; --color-surface-soft:#F6F9FC;
+  --color-border-subtle:#EDF2F7; --color-border-soft:#E0E6F0; --color-border-default:#E0E6F0; --color-border-medium:#D5DCEA;
+  --color-border-strong:#B9C8E0; --color-border-deep:#B9C8E0;
+  --color-success-text:#067647; --color-gain:#067647;
+  --chart-1:#16205B; --chart-2:#2A43A0; --chart-3:#7C88D2; --chart-4:#D1D6FF; --chart-5:#D1D6FF; --chart-other:#B9C8E0; --chart-grid:#EDF2F7; --chart-axis:#525F7F;
+  --radius-btn:6px; --radius-input:6px; --radius-pill:9999px; --radius-card:16px; --radius-panel:16px;
+  --shadow-card:var(--fd-shadow); --shadow-lift:var(--fd-shadow-lift); --shadow-focus:var(--fd-focus);
+
+  /* Page-level alias layers: declared on :root in their own files, so their var() values
+     are already resolved there; re-declare them here so they follow the new tokens. */
+  --cx-ink:#0C1228; --cx-navy:#16205B; --cx-orange:#2A43A0; --cx-ember:#2A43A0; --cx-honey:#F0F1FF; --cx-paper:#F6F9FC; --cx-rule:#E0E6F0; --cx-text:#3C4257; --cx-muted:#525F7F;
+  --uc-ink:#0C1228; --uc-navy:#16205B; --uc-orange:#2A43A0; --uc-ember:#2A43A0; --uc-honey:#F0F1FF; --uc-paper:#F6F9FC; --uc-rule:#E0E6F0; --uc-text2:#3C4257; --uc-muted:#525F7F;
+  --ig-ink:#0C1228; --ig-navy:#16205B; --ig-orange:#2A43A0; --ig-ember:#2A43A0; --ig-honey:#F0F1FF; --ig-paper:#F6F9FC; --ig-rule:#E0E6F0; --ig-text:#3C4257; --ig-muted:#525F7F;
+  --ig-serif:"Inter",ui-sans-serif,system-ui,sans-serif;
+  --fdh-navy:#16205B; --fdh-ink:#0C1228;
+}
+/* Accent rule: on dark bands the orange accent returns (as in the application) */
+body.fd-ref :is(.sr-on-dark,.sr-sun,.sr-foot,.fdh,.fd-head,.cxr__card,.calcform,.fdr__card,.sr-world-navy,.sr-world-midnight){
+  --sr-orange:#FF4A00; --sr-orange-light:#FF6A2B; --sr-orange-soft:#FF8A50; --sr-ember:#FF7A3D}
+
+/* ===== 2. Base and typography ============================================== */
+/* :where() keeps these at element specificity so dark-band colour rules still win */
+:where(body.fd-ref){background:#fff;color:var(--fd-text);font-family:var(--font-family-body);font-feature-settings:normal}
+:where(body.fd-ref) :is(h1,h2,h3,h4){font-family:var(--font-family-body);font-weight:600;color:var(--fd-text);letter-spacing:-.005em}
+:where(body.fd-ref) h1{font-size:clamp(28px,1.2vw + 22px,36px);line-height:1.2}
+:where(body.fd-ref) h2{font-size:clamp(22px,.6vw + 19px,26px);line-height:1.25}
+:where(body.fd-ref) h3{font-size:clamp(17px,.3vw + 16px,20px);line-height:1.3}
+:where(body.fd-ref) h4{font-size:16px;line-height:1.35}
+:where(body.fd-ref) .lede{font-size:18px;line-height:1.55;color:var(--fd-text-2)}
+:where(body.fd-ref) a{color:var(--fd-navy)}
+body.fd-ref :where(main) :is(p,li) a,body.fd-ref .note a{color:var(--fd-navy);text-decoration-color:var(--fd-border-strong)}
+body.fd-ref :is(.note,.disclaimer){color:var(--fd-label)}
+body.fd-ref .sr-eyebrow{font-size:12px;letter-spacing:.06em}
+body.fd-ref .breadcrumb{font-size:13px}
+body.fd-ref ::selection{background:var(--fd-light)}
+body.fd-ref :focus-visible{outline:2px solid var(--fd-navy);outline-offset:2px}
+body.fd-ref :is(.sr-on-dark,.sr-foot,.fd-head,.calcform,.sr-sun) :focus-visible{outline-color:#fff}
+body.fd-ref input[type=range]{accent-color:var(--fd-navy)}
+
+/* ===== 3. Buttons ========================================================== */
+body.fd-ref .btn{font-family:var(--font-family-body);font-weight:600;font-size:14px;border-radius:var(--fd-r-ctl);min-height:48px;padding:0 20px;box-shadow:none}
+body.fd-ref :is(.btn-primary,.btn-accent,.sr-btn-card,.sr-btn-navy){background:var(--fd-navy);border-color:var(--fd-navy);color:#fff}
+body.fd-ref :is(.btn-primary,.btn-accent,.sr-btn-card,.sr-btn-navy):hover{background:var(--fd-navy-hover);border-color:var(--fd-navy-hover);color:#fff}
+body.fd-ref :is(.btn-primary,.btn-accent):active{background:var(--fd-navy-pressed);border-color:var(--fd-navy-pressed)}
+body.fd-ref .btn-secondary{background:#fff;border:1px solid var(--fd-border-strong);color:var(--fd-navy)}
+body.fd-ref .btn-secondary:hover{background:var(--fd-tint);border-color:var(--fd-navy);color:var(--fd-navy)}
+body.fd-ref :is(.btn-ghost,.btn-link){color:var(--fd-navy)}
+body.fd-ref .sr-more svg{color:var(--fd-navy)}
+/* Buttons that are not .btn but act as primary actions */
+body.fd-ref :is(.frc__cta,.fg-dl__btn){background:var(--fd-navy);border-color:var(--fd-navy);color:#fff;border-radius:var(--fd-r-ctl);box-shadow:none}
+body.fd-ref :is(.frc__cta,.fg-dl__btn):hover{background:var(--fd-navy-hover);box-shadow:none}
+/* On dark bands: white primary, outlined secondary */
+body.fd-ref :is(.sr-on-dark,.sr-hero,.sr-sun,.fd-head,.sr-world-navy,.sr-world-midnight) .btn-primary{background:#fff;border-color:#fff;color:var(--fd-navy)}
+body.fd-ref :is(.sr-on-dark,.sr-hero,.sr-sun,.fd-head,.sr-world-navy,.sr-world-midnight) .btn-primary:hover{background:var(--fd-tint);border-color:var(--fd-tint);color:var(--fd-navy)}
+body.fd-ref :is(.sr-on-dark,.sr-hero,.sr-sun,.fd-head,.sr-world-navy,.sr-world-midnight) .btn-secondary{background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff}
+body.fd-ref :is(.sr-on-dark,.sr-hero,.sr-sun,.fd-head,.sr-world-navy,.sr-world-midnight) .btn-secondary:hover{background:rgba(255,255,255,.12);border-color:#fff;color:#fff}
+body.fd-ref .sr-hero .btn{box-shadow:none}
+
+/* ===== 4. Header, navigation, footer ======================================== */
+body.fd-ref .sr-aud{background:var(--fd-ink)}
+body.fd-ref .sr-head{border-bottom:1px solid var(--fd-border)}
+body.fd-ref .sr-head__row{min-height:72px}
+body.fd-ref .sr-nav__top{font-size:14px;font-weight:500;color:var(--fd-muted);border-radius:var(--fd-r-ctl)}
+body.fd-ref :is(.sr-nav__top:hover,.sr-nav__item:hover .sr-nav__top,.sr-nav__item.is-open .sr-nav__top){background:var(--fd-app);color:var(--fd-navy)}
+body.fd-ref .sr-nav__top[aria-current="page"]{color:var(--fd-navy);font-weight:600;box-shadow:inset 0 -2px 0 var(--fd-navy)}
+body.fd-ref .sr-signin{font-size:14px;color:var(--fd-navy)}
+body.fd-ref .sr-head .btn-primary{min-height:44px;background:var(--fd-navy);border-color:var(--fd-navy);color:#fff}
+body.fd-ref .sr-mega{border:1px solid var(--fd-border);border-radius:var(--fd-r-card);box-shadow:var(--fd-shadow-lift)}
+body.fd-ref .sr-mega__link{border-radius:var(--fd-r-ctl)}
+body.fd-ref .sr-mega__link:hover{background:var(--fd-app)}
+body.fd-ref .sr-mega__link b{font-weight:600;font-size:15px}
+body.fd-ref .sr-mega__promo{background:var(--fd-app);border-radius:var(--fd-r-card)}
+body.fd-ref .sr-mega__promo b{font-family:var(--font-family-body)}
+body.fd-ref .sr-mnav__panel{border-top-color:var(--fd-border)}
+body.fd-ref .sr-mnav__panel details{border-bottom-color:var(--fd-border)}
+/* CTA band and footer: dark navy, like the application's footer */
+body.fd-ref .sr-sun{background:var(--fd-grad)}
+body.fd-ref .sr-foot{background:var(--fd-ink);color:rgba(255,255,255,.78)}
+body.fd-ref .sr-foot__id{color:rgba(255,255,255,.78)}
+body.fd-ref .sr-foot__cols h3{color:#fff;font-size:12px}
+body.fd-ref .sr-foot__cols a{color:rgba(255,255,255,.78)}
+body.fd-ref .sr-foot__cols a:hover{color:#fff}
+body.fd-ref :is(.sr-disc,.sr-foot__legal){border-top-color:rgba(255,255,255,.14);color:rgba(255,255,255,.68)}
+body.fd-ref :is(.sr-disc__h,.sr-disc .sr-disc__lead){color:#fff}
+body.fd-ref .sr-foot__legal a{color:rgba(255,255,255,.68)}
+
+/* ===== 5. Heroes and the issuer banner ====================================== */
+body.fd-ref .sr-hero{padding:32px 0 44px;border-bottom:0;box-shadow:none}
+body.fd-ref :is(.sr-world-navy,.sr-world-midnight,.sr-world-orange,.sr-world-ember){background:var(--fd-grad)}
+body.fd-ref :is(.sr-world-peach,.sr-world-sunrise){background:var(--fd-tint-50)}
+body.fd-ref .sr-world-paper{background:#fff;border-bottom:1px solid var(--fd-border)}
+body.fd-ref :is(.brh,.cxh,.fdh){background:var(--fd-dots),var(--fd-grad);border-bottom:0}
+body.fd-ref .sr-hero h1{font-weight:600}
+body.fd-ref .sr-eyebrow{color:#fff}
+body.fd-ref :is(.sr-world-peach,.sr-world-sunrise,.sr-world-paper) .sr-eyebrow{color:var(--fd-label)}
+body.fd-ref :is(.fd-head,.page-bond .hero){background:var(--fd-grad);border-radius:var(--fd-r-card);box-shadow:var(--fd-shadow-lift)}
+body.fd-ref .fd-head .badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff}
+body.fd-ref .fd-head .fd-facts{border-top-color:rgba(255,255,255,.16)}
+
+/* ===== 6. Cards, stats, notes =============================================== */
+/* No background here on purpose: some .card elements are dark panels */
+body.fd-ref .card{border:1px solid var(--fd-border);border-radius:var(--fd-r-card);box-shadow:var(--fd-shadow)}
+body.fd-ref .card-tint{background:var(--fd-tint-50)}
+body.fd-ref .glance__item{background:#fff}
+body.fd-ref .linkgrid a.card{border:1px solid var(--fd-border);box-shadow:var(--fd-shadow);font-weight:600;font-size:16px}
+body.fd-ref .linkgrid a.card:hover{transform:none;border-color:var(--fd-border-strong);box-shadow:var(--fd-shadow-lift)}
+body.fd-ref .linkgrid a.card::after{background:var(--fd-navy)}
+body.fd-ref .linkgrid .card__meta{color:var(--fd-label)}
+body.fd-ref .card.stat{box-shadow:var(--fd-shadow)}
+body.fd-ref .stat__label{color:var(--fd-label);font-size:14px}
+body.fd-ref .stat__value{font-family:var(--font-family-body);font-weight:600;color:var(--fd-navy);letter-spacing:-.01em}
+body.fd-ref .sr-hero .card.stat{box-shadow:var(--fd-shadow-lift)}
+body.fd-ref .headline{background:var(--fd-tint);color:var(--fd-text);border:1px solid var(--fd-light);border-radius:var(--fd-r-card);box-shadow:none}
+body.fd-ref .headline .hl-fig{font-family:var(--font-family-body);color:var(--fd-navy)}
+body.fd-ref :is(.headline .hl-text,.headline .hl-src,.headline p){color:var(--fd-text-2)}
+body.fd-ref .headline a{color:var(--fd-navy)}
+body.fd-ref .example{background:var(--fd-app);border:1px solid var(--fd-border);border-radius:var(--fd-r-card)}
+body.fd-ref .alert{border-radius:var(--fd-r-card)}
+/* "Why an FD" dark cards */
+body.fd-ref .fdr__card{border-bottom-color:var(--fd-navy-2);border-radius:var(--fd-r-card)}
+body.fd-ref .fdr__icon{background:var(--fd-navy-2);color:#fff}
+body.fd-ref h3.fd-kind{color:var(--fd-label)}
+/* Heading marks */
+body.fd-ref :is(h2,.head,.page-head)::after,body.fd-ref p.lede::before{background-color:var(--fd-navy-2)}
+body.fd-ref :is(.sr-content>h2,.sr-content>section>h2)::before{background:var(--fd-navy-2)}
+
+/* ===== 7. Tables and rate cells ============================================= */
+body.fd-ref .table-wrap{border:1px solid var(--fd-border);border-radius:var(--fd-r-card);box-shadow:var(--fd-shadow);background:#fff}
+body.fd-ref .table th{background:var(--fd-tint);color:var(--fd-navy);font-size:12px;font-weight:600;letter-spacing:.05em;border-bottom:1px solid var(--fd-border)}
+body.fd-ref .table td{border-bottom:1px solid var(--fd-border-subtle);color:var(--fd-text)}
+body.fd-ref .table-hover tbody tr:hover{background:var(--fd-tint-50)}
+body.fd-ref .sr-main .table thead th{background:var(--fd-tint);color:var(--fd-navy)}
+body.fd-ref .sr-main .table tbody td{border-bottom-color:var(--fd-border-subtle)}
+body.fd-ref .sr-main .table tbody tr:hover td{background:var(--fd-tint-50)}
+/* Rate buttons (open the plan): plain figures in the application's green, outlined on hover */
+body.fd-ref .fd-rate{border-color:transparent;border-radius:var(--fd-r-ctl);background:transparent;color:var(--fd-success);font-weight:600}
+body.fd-ref .fd-rate:hover{border-color:var(--fd-success-border);background:var(--fd-success-bg)}
+body.fd-ref .fd-rate[aria-pressed="true"]{background:var(--fd-success-bg);border-color:var(--fd-success)}
+/* Row actions in tables */
+body.fd-ref td .btn{min-height:36px;padding:0 14px;font-size:13px;border-radius:var(--fd-r-ctl)}
+/* Compare toggle and selected row */
+body.fd-ref .rc__add.is-on{color:var(--fd-navy)}
+body.fd-ref .rc__add.is-on .rc__addi{background:var(--fd-navy);border-color:var(--fd-navy)}
+body.fd-ref .rc__add:hover .rc__addi{border-color:var(--fd-navy)}
+body.fd-ref tr:has(.rc__add.is-on) td{background:var(--fd-tint-50)}
+body.fd-ref .rc__x:hover{background:var(--fd-tint);color:var(--fd-navy)}
+body.fd-ref :is(.br-count,.rc__hint,.frc__link){color:var(--fd-navy)}
+
+/* ===== 8. Tabs, chips, badges ============================================== */
+body.fd-ref .chip{border-radius:var(--fd-r-ctl);border:1px solid var(--fd-border);background:var(--fd-tint-50);color:var(--fd-text);font-weight:500;font-size:13px}
+body.fd-ref :is(.chip[aria-pressed="true"],.chip.is-active){background:var(--fd-navy);border-color:var(--fd-navy);color:#fff}
+body.fd-ref .tabs{border-bottom-color:var(--fd-border)}
+body.fd-ref .tab{border-radius:var(--fd-r-ctl);color:var(--fd-text);font-weight:500}
+body.fd-ref .tab[aria-selected="true"]{background:var(--fd-navy);color:#fff}
+body.fd-ref :is(.segmented,.uc-tabs,.uc-nav){background:#fff;border:1px solid var(--fd-border);border-radius:var(--fd-r-grp);box-shadow:none;padding:4px}
+body.fd-ref :is(.segmented button,.uc-tabs button,.uc-nav a){border-radius:var(--fd-r-ctl);color:var(--fd-text);font-weight:500;font-size:14px}
+body.fd-ref :is(.segmented button,.uc-tabs button,.uc-nav a):hover{background:var(--fd-app);color:var(--fd-navy)}
+body.fd-ref :is(.segmented button[aria-pressed="true"],.uc-tabs button[aria-selected=true]){background:var(--fd-navy);color:#fff}
+body.fd-ref .brt__tabs button[aria-selected="true"] svg{color:#fff}
+body.fd-ref .brt__tabs button:hover{background:var(--fd-app)}
+body.fd-ref :is(.tag,.badge){border-radius:var(--fd-r-pill);background:var(--fd-tint);color:var(--fd-navy);font-weight:500;border:1px solid var(--fd-light)}
+body.fd-ref :is(.tag.cat,.badge.illus,.sr-tagpill){background:var(--fd-tint);color:var(--fd-navy)}
+body.fd-ref .status{border-radius:var(--fd-r-pill)}
+
+/* ===== 9. Inputs ============================================================ */
+body.fd-ref :is(.input,.select,.textarea,.search input){border-radius:var(--fd-r-ctl);border:1px solid var(--fd-border);background-color:#fff;min-height:48px}
+body.fd-ref :is(.input,.select,.textarea):hover{border-color:var(--fd-border-strong)}
+body.fd-ref :is(.input,.select,.textarea):focus{border-color:var(--fd-navy);box-shadow:var(--fd-focus);outline:none}
+
+/* ===== 10. FAQ and accordions =============================================== */
+body.fd-ref .faq details{border-bottom:1px solid var(--fd-border)}
+body.fd-ref :is(.faq summary,details.fold>summary){font-weight:600;font-size:16px;color:var(--fd-text)}
+body.fd-ref .sr-faq .faq details{border:1px solid var(--fd-border);border-radius:var(--fd-r-card)}
+
+/* ===== 11. Issuer pages: steps, documents, payment ========================== */
+body.fd-ref .uc-steps>li{border:1px solid var(--fd-border);border-radius:var(--fd-r-card);box-shadow:var(--fd-shadow)}
+body.fd-ref .uc-steps>li::before{border-radius:var(--fd-r-ctl);background:var(--fd-tint);color:var(--fd-navy);font-weight:700}
+body.fd-ref .uc-steps>li:last-child{background:var(--fd-navy);border-color:var(--fd-navy)}
+body.fd-ref .uc-steps>li:last-child::before{background:#fff;color:var(--fd-navy)}
+body.fd-ref .uc-card{border:1px solid var(--fd-border);border-radius:var(--fd-r-card);box-shadow:var(--fd-shadow)}
+body.fd-ref .uc-doc{border:1px solid var(--fd-border);border-radius:var(--fd-r-card)}
+body.fd-ref .uc-doc__ic{background:var(--fd-tint);color:var(--fd-navy-2);border-radius:var(--fd-r-ctl)}
+body.fd-ref .uc-pay{background:var(--fd-tint-50);border:1px dashed var(--fd-border-strong);border-radius:var(--fd-r-card)}
+body.fd-ref .uc-pay .uc-pay__t{color:var(--fd-navy-2)}
+body.fd-ref .xh__senior{color:var(--fd-success)}
+body.fd-ref .xh.is-senior{border-color:var(--fd-light);box-shadow:inset 4px 0 0 var(--fd-navy-2)}
+
+/* ===== 12. Guide pages: callouts, cases, cards ============================== */
+body.fd-ref :is(.ew-lock,.ew-docnote,.rn-note,.rn-sub>div,.frc__warn,.tx-who__card--no){background-color:var(--fd-tint-50);border-color:var(--fd-light);border-left-color:var(--fd-navy-2)}
+body.fd-ref .tx-who__card--no{border-top-color:var(--fd-navy-2)}
+body.fd-ref :is(.ew-lock__k,.ew-navh,.tx-who__tag,.rn-card__tag,.ew-pill,.ew-case h5){color:var(--fd-navy)}
+body.fd-ref :is(.ew-pill,.rn-card__tag){background-color:var(--fd-tint);border-color:var(--fd-light)}
+body.fd-ref :is(.ew-tab,.ew-tab[aria-selected="true"]){border-left-color:var(--fd-navy-2)}
+body.fd-ref .ew-tab:hover{background:var(--fd-tint)}
+body.fd-ref :is(.ew-panel,.rn-card)::before{background-color:var(--fd-navy-2)}
+body.fd-ref .ew-case{border:1px solid var(--fd-border);border-radius:var(--fd-r-ctl)}
+body.fd-ref .ew-doclist li{background:var(--fd-tint-50);border:1px solid var(--fd-border);border-radius:var(--fd-r-ctl)}
+body.fd-ref :is(.ig-card--nbfc,.ig-card--hfc){background:#fff;border-color:var(--fd-border)}
+body.fd-ref :is(.ig-card--nbfc,.ig-card--hfc)::before{background:var(--fd-navy-2)}
+body.fd-ref .ig-card__facts{border-top-color:var(--fd-border-subtle)}
+body.fd-ref .sr-content li::before{background-color:var(--fd-navy-2)}
+body.fd-ref .fg-dl{border:1px solid var(--fd-light);background:var(--fd-tint-50);box-shadow:inset 4px 0 0 var(--fd-navy-2);border-radius:var(--fd-r-card)}
+body.fd-ref .fg-dl__t{color:var(--fd-text)}
+
+/* ===== 13. FD calculator: the dark input panel keeps its role ================ */
+body.fd-ref .calc{border-radius:var(--fd-r-card);border:1px solid var(--fd-border);box-shadow:var(--fd-shadow)}
+body.fd-ref .calc .calcform{background:linear-gradient(160deg,#16205B 0%,#0C1228 100%);color:#fff;border:0;box-shadow:none;border-radius:0}
+body.fd-ref .calcform :is(.select,.input){border-radius:var(--fd-r-ctl);border:1px solid rgba(255,255,255,.18);background-color:rgba(255,255,255,.08);color:#fff}
+body.fd-ref .calcform .select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23D1D6FF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")}
+body.fd-ref .calcform :is(.select,.input):focus{outline:none;box-shadow:0 0 0 3px rgba(209,214,255,.35);border-color:#D1D6FF;background-color:rgba(255,255,255,.12)}
+body.fd-ref .calcform .field:first-child .select{border-color:#D1D6FF;background-color:rgba(209,214,255,.14)}
+body.fd-ref .calcform .cx-ratebox{background-color:rgba(255,255,255,.08);border:1px solid rgba(209,214,255,.35);color:#fff}
+body.fd-ref .calcform .cx-ratebox *{color:inherit}
+body.fd-ref .calcform input.cx-sl{accent-color:#D1D6FF}
+body.fd-ref .calcform input.cx-sl::-webkit-slider-runnable-track{background:linear-gradient(to right,#D1D6FF var(--p),rgba(255,255,255,.2) var(--p))}
+body.fd-ref .calcform input.cx-sl::-moz-range-progress{background:#D1D6FF}
+body.fd-ref .calcform input.cx-sl::-webkit-slider-thumb{background:#fff;border:4px solid var(--fd-navy-300)}
+body.fd-ref .res{border:1px solid var(--fd-border);border-radius:var(--fd-r-card)}
+body.fd-ref .res .badge{color:var(--fd-navy)}
+body.fd-ref .cxr__card{border-bottom:0;background:linear-gradient(160deg,#16205B 0%,#0C1228 100%);border-radius:var(--fd-r-card)}
+body.fd-ref .uc-doc.is-off .uc-doc__ic{background:var(--fd-app);color:#8898AA}
+
+/* ===== 14. FD Explorer estimator: same treatment as the calculator panel ===== */
+body.fd-ref .frc__in{background:linear-gradient(160deg,#16205B 0%,#0C1228 100%)}
+body.fd-ref .frc__card{background:linear-gradient(160deg,#16205B 0%,#0C1228 100%);border-bottom:0;border-radius:var(--fd-r-card)}
+body.fd-ref .frc__in select{border-radius:var(--fd-r-ctl)}
+body.fd-ref .frc__in select:hover{border-color:rgba(209,214,255,.6)}
+body.fd-ref .frc__in select:focus{border-color:#D1D6FF;box-shadow:0 0 0 3px rgba(209,214,255,.30)}
+body.fd-ref .frc__box:focus-within{border-color:#D1D6FF;box-shadow:0 0 0 2px rgba(209,214,255,.35)}
+body.fd-ref .frc__ratebox{background:rgba(255,255,255,.08);border:1px solid rgba(209,214,255,.35);border-radius:var(--fd-r-ctl);color:#fff}
+body.fd-ref .frc input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(to right,#D1D6FF var(--p),rgba(255,255,255,.2) var(--p))}
+body.fd-ref .frc input[type=range]::-webkit-slider-thumb{background:#fff;border:4px solid var(--fd-navy-300)}
+body.fd-ref .frc input[type=range]::-moz-range-progress{background:#D1D6FF}
+body.fd-ref .frc input[type=range]::-moz-range-thumb{border-color:var(--fd-navy-300)}
+/* Expert-help WhatsApp button: same green family, darkened to pass 4.5:1 with white text */
+body.fd-ref .xh__wa{background:#0E7340;border-color:#0E7340}
+body.fd-ref .xh__wa:hover{background:#0B5E34;border-color:#0B5E34}
+body.fd-ref .frc__tbl th{background:var(--fd-tint);color:var(--fd-navy);font-size:12px;letter-spacing:.05em;text-transform:uppercase;border-bottom:1px solid var(--fd-border)}
+
+/* ===== 15. Folded sections (fd-fold.js): heading = button, like the app's "About company" rows ===== */
+body.fd-ref .fd-fold__btn{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;
+  cursor:pointer;font:inherit;color:inherit;letter-spacing:inherit;text-align:left;border-radius:var(--fd-r-ctl)}
+body.fd-ref .fd-fold__btn::after{content:"";flex:none;width:9px;height:9px;margin:0 6px 4px 0;border:solid var(--fd-label);border-width:0 2px 2px 0;
+  transform:rotate(45deg);transition:transform .2s var(--ease-standard,ease)}
+body.fd-ref .fd-fold__h.is-open .fd-fold__btn::after{transform:rotate(-135deg);margin-bottom:-4px}
+body.fd-ref .fd-fold__btn:hover{color:var(--fd-navy-2)}
+body.fd-ref .fd-fold__btn:hover::after{border-color:var(--fd-navy-2)}
+body.fd-ref .fd-fold__btn:focus-visible{outline:2px solid var(--fd-navy);outline-offset:4px}
+body.fd-ref .fd-fold__h:not(.is-open){margin-bottom:0}
+/* a closed part keeps no box (hidden="until-found" leaves the element's own box in place) */
+body.fd-ref .fd-fold__part[hidden]{margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;min-height:0!important}
+body.fd-ref .fd-fold__part[hidden]:not([hidden="until-found"]){display:none!important}
+/* Rates page: each closed bank group reads as one row */
+body.fd-ref section.br-grp:has(> .fd-fold__h){border:1px solid var(--fd-border);border-radius:var(--fd-r-card);padding:18px 20px;margin:0 0 12px;background:#fff;box-shadow:var(--fd-shadow)}
+body.fd-ref section.br-grp > .fd-fold__h{margin:0}
+body.fd-ref section.br-grp > .fd-fold__h.is-open{margin-bottom:16px}
+/* Explorer: first 10 plans, then the button (screen only; print shows all) */
+@media screen{ body.fd-ref .fd-capped :is(#plans,table.plans) tbody tr:nth-child(n+11){display:none} }
+body.fd-ref .fd-more{display:flex;margin:16px auto 0;min-width:220px;justify-content:center}
+body.fd-ref .fd-more[hidden]{display:none}
+/* fold layout refinements */
+body.fd-ref .fd-fold__btn{justify-content:flex-start;gap:10px}
+body.fd-ref .fd-fold__btn::after{margin-left:auto}
+body.fd-ref .uc-grid:has(.fd-fold__h){align-items:start}
+body.fd-ref .sr-content>h2.fd-fold__h .fd-fold__btn{width:auto;gap:16px}
+body.fd-ref .sr-content>h2.fd-fold__h .fd-fold__btn::after{margin-left:4px}
+
+/* ===== 16. Visible boundaries and clear links (user feedback, 28 Nov 2026) ===== */
+/* Lines: the app's lightest greys were too faint on white; use a clearly visible grey-blue */
+body.fd-ref{
+  --fd-border:#D3DAE5; --fd-border-subtle:#E1E6EE; --fd-border-strong:#A9B6CC;
+  --sr-rule:#D3DAE5; --sr-rule-2:#C6CFDC;
+  --color-border-subtle:#E1E6EE; --color-border-soft:#D3DAE5; --color-border-default:#D3DAE5; --color-border-medium:#C6CFDC;
+  --color-border-strong:#A9B6CC; --color-border-deep:#A9B6CC;
+  --cx-rule:#D3DAE5; --uc-rule:#D3DAE5; --ig-rule:#D3DAE5;
+  --fd-link:#1D4ED8; --fd-link-hover:#1E3A8A;
+}
+/* Glossary ("Words You Will See on an FD Page"): each term in its own outlined box */
+body.fd-ref dl.terms{gap:12px}
+body.fd-ref dl.terms>div{border:1px solid var(--fd-border);border-radius:12px;padding:16px 18px;background:var(--fd-tint-50)}
+body.fd-ref dl.terms dt{color:var(--fd-text)}
+/* Links: one clear style (blue + underline) for every text link on light backgrounds.
+   Buttons, cards, tabs, tiles and links on dark panels keep their own look. */
+body.fd-ref main a[href]:not(.btn):not(.card):not(.ncd-card):not(.uc-doc):not(.ew-tab):not([role=tab]):not(.fdt__item):not(.fd-more):not(.chip):not(.frc__cta):not([class*="xh__"]):not([class*="cta"]):not(.uc-nav a):not(.linkgrid a):not(.breadcrumb a):not(:is(.sr-on-dark,.sr-hero,.fdh,.fd-head,.calcform,.frc__in,.cxr__card,.fdr__card,.uc-steps>li:last-child) a){
+  color:var(--fd-link);text-decoration-line:underline;text-decoration-color:rgba(29,78,216,.45);text-decoration-thickness:1px;text-underline-offset:3px}
+body.fd-ref main a[href]:not(.btn):not(.card):not(.ncd-card):not(.uc-doc):not(.ew-tab):not([role=tab]):not(.fdt__item):not(.fd-more):not(.chip):not(.frc__cta):not([class*="xh__"]):not([class*="cta"]):not(.uc-nav a):not(.linkgrid a):not(.breadcrumb a):not(:is(.sr-on-dark,.sr-hero,.fdh,.fd-head,.calcform,.frc__in,.cxr__card,.fdr__card,.uc-steps>li:last-child) a):hover{
+  color:var(--fd-link-hover);text-decoration-color:currentColor;text-decoration-thickness:2px}
+body.fd-ref main .sr-more svg{color:currentColor}
+
+/* ===== 17. FAQ boxes: inner spacing and gaps ================================= */
+body.fd-ref .sr-faq .faq{display:flex;flex-direction:column;gap:12px}
+body.fd-ref .sr-faq .faq details{padding:0 20px;background:#fff;transition:border-color .15s}
+body.fd-ref .sr-faq .faq details:hover,body.fd-ref .sr-faq .faq details[open]{border-color:var(--fd-border-strong)}
+body.fd-ref .sr-faq .faq summary{padding:18px 0;align-items:center}
+body.fd-ref .sr-faq .faq details>:not(summary){margin-top:0;padding-bottom:18px}
+body.fd-ref .sr-faq .faq details>:not(summary):not(:last-child){padding-bottom:0;margin-bottom:12px}
+body.fd-ref .sr-faq .faq details>:last-child:not(summary){margin-bottom:0}
+
+/* ===== 18. Explorer filters as dropdowns (assets/fd-filter-dd.js) =========== */
+body.fd-ref .fx-side fieldset.fd-dd{position:relative;min-width:0}
+body.fd-ref .fd-dd__btn{display:flex;align-items:center;width:100%;min-height:44px;margin-top:6px;padding:0 40px 0 12px;
+  border:1px solid var(--fd-border-strong);border-radius:6px;background:#fff;color:var(--fd-text);font:inherit;font-size:14px;
+  text-align:left;cursor:pointer;position:relative}
+body.fd-ref .fd-dd__btn::after{content:"";position:absolute;right:14px;top:50%;width:8px;height:8px;margin-top:-6px;
+  border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .15s}
+body.fd-ref .fd-dd.is-open .fd-dd__btn::after{transform:rotate(-135deg);margin-top:-2px}
+body.fd-ref .fd-dd__btn:hover,body.fd-ref .fd-dd.is-open .fd-dd__btn{border-color:var(--fd-navy,#16205B)}
+body.fd-ref .fd-dd__btn.is-set{font-weight:600;color:var(--fd-navy,#16205B)}
+body.fd-ref .fd-dd__val{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.fd-ref .fd-dd__panel{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:40;max-height:300px;overflow:auto;
+  padding:6px;background:#fff;border:1px solid var(--fd-border-strong);border-radius:8px;box-shadow:0 12px 28px rgba(22,32,91,.16)}
+body.fd-ref .fd-dd__panel[hidden]{display:none}
+body.fd-ref .fd-dd__panel label{margin:0;padding:8px 10px;border-radius:6px;cursor:pointer}
+body.fd-ref .fd-dd__panel label:hover{background:var(--fd-tint-50,#F4F6FB)}
+
+/* ===== 19. Documents guide: Company dropdown (assets/fd-docs-co.js) ========= */
+body.fd-ref .fd-dkco{margin:20px 0 20px;max-width:340px}
+body.fd-ref .fd-dkco .fl{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px;color:var(--fd-text)}
+body.fd-ref .fd-dkco .select{width:100%;min-height:44px;font-weight:400;border-color:var(--fd-border-strong)}
+body.fd-ref .ew-panel__head h4{font-family:inherit}
+
+/* ===== 20. Coming Soon page ================================================= */
+body.fd-ref .fd-soon .sr-wrap{min-height:52vh;display:flex;align-items:center}
+body.fd-ref .fd-soon .fdh__copy{max-width:640px}
+body.fd-ref .fd-soon__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+body.fd-ref .fd-soon__cta .btn-primary{background:#fff;color:#16205B;border-color:#fff}
+body.fd-ref .fd-soon__cta .btn-primary:hover{background:#E8ECF7;border-color:#E8ECF7;color:#16205B}
+body.fd-ref .fd-soon__cta .btn-secondary{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7)}
+body.fd-ref .fd-soon__cta .btn-secondary:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* Footer logo: the dark word 'Money' turned white on the dark footer */
+body.fd-ref footer .sr-logo svg path[fill="#16205B"]{fill:#fff}
+

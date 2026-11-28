@@ -1,0 +1,55 @@
+/* "Book with Expert Help" beside Invest Now: WhatsApp chat, WhatsApp call-back request, or a phone call */
+.xh{display:flex;flex-direction:column;gap:8px;padding:14px 16px;border:1px solid var(--sr-rule,#E5DCCC);border-radius:12px;background:var(--sr-paper,#FBF6EE)}
+.xh__t{margin:0;font-size:15px;font-weight:700;line-height:1.3;color:var(--sr-ink,#0C1240)}
+.xh__s{margin:0;font-size:13px;line-height:1.45;color:var(--sr-muted,#5A6084)}
+.xh__senior{display:none;color:var(--sr-ember,#C93A00)}
+.xh__btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.xh__wa,.xh__cb{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:10px;
+  font-size:15px;font-weight:700;text-decoration:none;transition:background .15s ease,border-color .15s ease,color .15s ease}
+.xh__wa{flex:1 1 200px;background:#128C4B;color:#fff;border:1px solid #128C4B}
+.xh__wa:hover{background:#0E7340;border-color:#0E7340;color:#fff}
+.xh__cb{flex:1 1 160px;background:#fff;color:var(--sr-navy,#16205B);border:1px solid var(--sr-navy,#16205B)}
+.xh__cb:hover{background:var(--sr-navy,#16205B);color:#fff}
+.xh__wa:focus-visible,.xh__cb:focus-visible,.xh__call a:focus-visible{outline:3px solid var(--sr-orange,#FF4A00);outline-offset:2px}
+.xh__call{display:flex;align-items:center;gap:6px;margin:0;font-size:14px;color:var(--sr-text-2,#3B4170)}
+.xh__call svg{flex:none;color:var(--sr-orange,#FF4A00)}
+.xh__call a{font-weight:700;color:var(--sr-navy,#16205B);text-decoration:underline;text-underline-offset:2px}
+
+/* Senior Citizen on: highlighted and larger, so the help option is easy to spot */
+.xh.is-senior{background:var(--sr-honey-light,#FFF1EA);border-color:#FFB48F;box-shadow:inset 4px 0 0 var(--sr-orange,#FF4A00)}
+.xh.is-senior .xh__senior{display:inline}
+.xh.is-senior .xh__t{font-size:16px}
+.xh.is-senior .xh__wa,.xh.is-senior .xh__cb{min-height:48px;font-size:16px}
+
+/* FD Explorer calculator: compact, under Invest Now */
+.xh--calc{margin-top:10px;padding:12px;gap:8px}
+.xh--calc .xh__t{font-size:14px}
+.xh--calc .xh__s{display:none}
+.xh--calc .xh__btns{flex-direction:column}
+.xh--calc .xh__wa,.xh--calc .xh__cb{flex:none;width:100%}
+.xh--calc .xh__call{font-size:13px}
+
+/* company page plan drawer: a strip above Close / Invest Now */
+.xh--drawer{margin:0 var(--space-6,24px) 12px;flex:none}
+@media (max-width:600px){.xh--drawer{margin:0 var(--space-4,16px) 10px;padding:12px}.xh--drawer .xh__s{display:none}}
+/* sign-in popup */
+.xh--modal{margin-top:18px}
+/* drawer: keep the strip short so the plan details keep their room */
+.xh--drawer{padding:10px 14px;gap:6px}
+.xh--drawer .xh__s{display:none}
+.xh--drawer .xh__wa,.xh--drawer .xh__cb{min-height:42px}
+.xh--drawer.is-senior .xh__wa,.xh--drawer.is-senior .xh__cb{min-height:44px}
+/* plan drawer details: long values (e.g. Shriram's compounding line) wrap instead of running over the labels */
+#drawer .kv{grid-template-columns:max-content minmax(0,1fr)}
+#drawer .kv dd{min-width:0;white-space:normal;overflow-wrap:anywhere;text-align:right}
+
+/* drawer: compact version */
+.xh--drawer,.xh--drawer.is-senior{margin:0 var(--space-4,16px) 8px;padding:8px 12px;gap:4px;border-radius:10px}
+.xh--drawer .xh__t,.xh--drawer.is-senior .xh__t{font-size:13px}
+.xh--drawer .xh__btns{margin-top:0;gap:6px;flex-wrap:nowrap}
+.xh--drawer .xh__wa,.xh--drawer .xh__cb,.xh--drawer.is-senior .xh__wa,.xh--drawer.is-senior .xh__cb{flex:1 1 0;min-height:34px;padding:0 10px;font-size:13px;border-radius:8px;gap:6px}
+.xh--drawer .xh__wa svg{width:15px;height:15px}
+.xh--drawer .xh__call{font-size:12px}
+.xh--drawer .xh__call svg{width:13px;height:13px}
+@media (max-width:400px){.xh--drawer .xh__btns{flex-wrap:wrap}}
+#drawer .xh--drawer,#drawer .xh--drawer.is-senior{margin:0}

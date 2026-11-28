@@ -1,0 +1,79 @@
+/* FD guide: "Understanding Different Types of FD Issuers". Protection band, three issuer cards, numbered checklist. */
+:root{--ig-ink:var(--sr-ink,#0C1240);--ig-navy:var(--sr-navy,#16205B);--ig-orange:var(--sr-orange,#FF4A00);--ig-ember:var(--sr-ember,#C93A00);
+  --ig-honey:var(--sr-honey-light,#FFF1EA);--ig-paper:var(--sr-paper,#FBF6EE);--ig-rule:var(--sr-rule,#E5DCCC);--ig-text:var(--sr-text-2,#3B4170);--ig-muted:var(--sr-muted,#5A6084);
+  --ig-serif:var(--font-family-display,"Source Serif 4",Georgia,serif)}
+
+.sr-content>.ig-intro{max-width:760px;margin:40px 0 0;font-size:18px;line-height:1.7;color:var(--ig-text)}
+.sr-content>h2#issuer-types-compared{margin-top:48px}
+.sr-content>h2#how-to-choose-an-issuer{margin-top:56px}
+
+/* protection band: the DICGC figure, stated once */
+.ig-protect{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:28px;align-items:center;margin:20px 0 0;padding:26px 28px;border-radius:16px;color:#fff;border-bottom:4px solid var(--ig-orange);
+  background:radial-gradient(420px 240px at 0% 0%,rgba(255,74,0,.32) 0%,rgba(255,74,0,0) 70%),linear-gradient(150deg,var(--ig-navy) 0%,var(--ig-ink) 100%)}
+.ig-protect__fig{display:flex;flex-direction:column;gap:4px;padding-right:24px;border-right:1px solid rgba(255,255,255,.2)}
+.ig-protect__num{font-family:var(--ig-serif);font-size:clamp(34px,4vw,46px);font-weight:600;line-height:1.05;color:#FF8A50}
+.ig-protect__cap{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#C9CEE8}
+.ig-protect__txt p{max-width:none;margin:0;font-size:15.5px;line-height:1.65;color:rgba(255,255,255,.9)}
+.ig-protect__txt p+p{margin-top:10px}
+.ig-protect__txt strong{color:#fff}
+
+/* three issuer cards */
+.ig-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:20px 0 0}
+.ig-card{position:relative;display:flex;flex-direction:column;padding:24px 22px 20px;border:1px solid var(--ig-rule);border-radius:16px;background:#fff;box-shadow:var(--sr-shadow-short,3px 3px 0 rgba(22,32,91,.07));overflow:hidden}
+.ig-card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--ig-navy)}
+.ig-card--nbfc::before{background:var(--ig-orange)}
+.ig-card--hfc::before{background:var(--ig-ember)}
+.ig-card__tag{align-self:flex-start;max-width:none;margin:0 0 12px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.ig-card__tag--yes{background:#E8EAF5;color:var(--ig-navy)}
+.ig-card__tag--no{background:var(--ig-honey);color:var(--ig-ember)}
+.ig-card h3{margin:0 0 8px;font-family:var(--ig-serif);font-size:24px;line-height:1.2;color:var(--ig-ink);scroll-margin-top:var(--space-20,80px)}
+.ig-card__lede{max-width:none;margin:0 0 16px;font-size:15px;line-height:1.6;color:var(--ig-text)}
+.ig-card__facts{display:grid;gap:10px;margin:0 0 18px;padding:14px 0 0;border-top:1px solid #F0E9DC}
+.ig-card__facts dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ig-muted)}
+.ig-card__facts dd{margin:2px 0 0;font-size:15px;font-weight:600;line-height:1.45;color:var(--ig-ink)}
+.ig-card__offer{margin-top:auto;padding:14px 16px;border-radius:12px;background:var(--ig-paper)}
+.ig-card__offer-h{max-width:none;margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ig-ember)}
+.ig-card__offer ul{margin:0;padding:0;list-style:none;display:grid;gap:2px}
+.ig-card__offer li{max-width:none;margin:0}
+.ig-card__offer a{position:relative;display:flex;align-items:center;min-height:36px;padding-right:22px;font-size:15px;font-weight:700;color:var(--ig-navy);text-decoration:none;border-radius:6px}
+.ig-card__offer a::after{content:"\2192";position:absolute;right:2px;color:var(--ig-orange);transition:transform .15s}
+.ig-card__offer a:hover{color:var(--ig-ember);text-decoration:underline;text-underline-offset:3px}
+.ig-card__offer a:hover::after{transform:translateX(3px)}
+.ig-card__offer a:focus-visible,.ig-steps a:focus-visible{outline:3px solid var(--ig-orange);outline-offset:2px}
+.sr-content>.ig-note{max-width:none;margin:14px 0 0;font-size:14px;line-height:1.6;color:var(--ig-muted)}
+
+/* how to choose: numbered checklist */
+.ig-steps{counter-reset:ig;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;margin:20px 0 0;padding:0;list-style:none}
+.ig-steps li{counter-increment:ig;position:relative;max-width:none;margin:0;padding:16px 18px 16px 62px;border:1px solid var(--ig-rule);border-radius:12px;background:#fff;font-size:15.5px;line-height:1.6;color:var(--ig-text)}
+.ig-steps li::before{content:counter(ig);position:absolute;left:16px;top:15px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ig-orange);font-family:var(--ig-serif);font-size:16px;font-weight:700;color:#fff}
+.ig-steps li:last-child{grid-column:1/-1;border-color:var(--ig-navy);background:#F4F5FB}
+.ig-steps li:last-child::before{background:var(--ig-navy)}
+.ig-steps strong{color:var(--ig-ink)}
+.ig-steps a{color:var(--ig-ember);text-underline-offset:3px}
+
+@media (max-width:980px){.ig-cards{grid-template-columns:1fr 1fr}.ig-card--hfc{grid-column:1/-1}}
+@media (max-width:720px){
+  .sr-content>.ig-intro{margin-top:28px;font-size:16.5px}
+  .ig-protect{grid-template-columns:1fr;gap:16px;padding:20px 18px}
+  .ig-protect__fig{padding:0 0 14px;border-right:0;border-bottom:1px solid rgba(255,255,255,.2)}
+  .ig-cards{grid-template-columns:1fr}.ig-card--hfc{grid-column:auto}
+  .ig-card{padding:22px 18px 18px}
+  .ig-steps{grid-template-columns:1fr}
+  .ig-steps li{padding:14px 16px 14px 56px}
+  .ig-steps li::before{left:14px}
+}
+@media (prefers-reduced-motion:reduce){.ig-card__offer a::after{transition:none}.ig-card__offer a:hover::after{transform:none}}
+
+/* NBFC and housing finance lead; banks sit last and quieter */
+.ig-lead{max-width:none;margin:8px 0 0;font-size:16px;font-weight:600;color:var(--ig-navy,#16205B)}
+.ig-cards{grid-template-columns:minmax(0,1.1fr) minmax(0,1.1fr) minmax(0,.9fr)}
+.ig-card--nbfc,.ig-card--hfc{background:#FFF8F3;border-color:#F2C9B3}
+.ig-card--nbfc::before,.ig-card--hfc::before{background:var(--ig-orange);height:6px}
+.ig-card--bank::before{background:#C9CEE8}
+.ig-card__tag--rated{background:var(--ig-orange);color:#fff}
+.ig-protect{display:block;margin:16px 0 0;padding:16px 20px;border:1px solid var(--ig-rule,#E5DCCC);border-left:5px solid var(--ig-orange);border-radius:12px;background:#fff;color:var(--ig-navy,#16205B);border-bottom-width:1px}
+.ig-protect p{max-width:none;margin:0;font-size:15px;line-height:1.6;color:inherit}
+.ig-protect p+p{margin-top:8px}
+.ig-protect strong{color:var(--ig-ink,#0C1240)}
+@media (max-width:980px){.ig-cards{grid-template-columns:1fr 1fr}.ig-card--hfc{grid-column:auto}.ig-card--bank{grid-column:1/-1}}
+@media (max-width:720px){.ig-cards{grid-template-columns:1fr}.ig-card--bank{grid-column:auto}.ig-protect{padding:14px 16px}}

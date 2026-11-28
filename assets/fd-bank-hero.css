@@ -1,0 +1,170 @@
+/* Bank FD Rates hero: original content, restyled to a navy ground with red-orange accents and the safe on an orange disc */
+.brh{color:#fff;background:
+  radial-gradient(rgba(255,255,255,.05) 1.2px,transparent 1.4px) 0 0/22px 22px,
+  radial-gradient(680px 420px at 80% 35%,rgba(255,74,0,.38) 0%,rgba(255,74,0,0) 70%),
+  radial-gradient(520px 320px at 0% 100%,rgba(227,30,36,.22) 0%,rgba(227,30,36,0) 70%),
+  linear-gradient(150deg,var(--sr-navy,#16205B) 0%,var(--sr-ink,#0C1240) 100%);
+  border-bottom:4px solid var(--sr-orange,#FF4A00)}
+.brh .breadcrumb,.brh .breadcrumb a,.brh .breadcrumb [aria-current="page"]{color:rgba(255,255,255,.7)}
+.brh .breadcrumb a:hover{color:#fff}
+.brh h1{color:#fff}
+.brh .head{border-bottom:1px solid rgba(255,255,255,.2)}
+.brh .sub{color:rgba(255,255,255,.82)}
+.brh .head::after{content:"";display:block;width:56px;height:3px;margin-top:16px;border-radius:2px;background:var(--sr-orange,#FF4A00)}
+.brh .meta.br-ason{color:rgba(255,255,255,.7)}
+
+/* "Available on MoneyHoney": Bank / Corporate / Housing Finance FD tabs */
+.brt__tabs{display:inline-flex;flex-wrap:wrap;gap:4px;margin:14px 0 4px;padding:5px;border-radius:9999px;
+  background:#fff;border:1px solid var(--sr-rule,#E5DCCC);box-shadow:0 2px 8px rgba(22,32,91,.06)}
+.brt__tabs button{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 18px;border:0;border-radius:9999px;
+  background:none;font:inherit;font-size:14px;font-weight:600;color:var(--sr-text-2,#3B4170);cursor:pointer;transition:background .15s,color .15s}
+.brt__tabs button svg{color:var(--sr-orange,#FF4A00)}
+.brt__tabs button:hover{background:var(--sr-honey-light,#FFF1EA)}
+.brt__tabs button[aria-selected="true"]{background:var(--sr-navy,#16205B);color:#fff}
+.brt__tabs button[aria-selected="true"] svg{color:#FF7A3D}
+.brt__tabs button:focus-visible{outline:2px solid var(--sr-orange,#FF4A00);outline-offset:2px}
+.brt__feats{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 6px;padding:0;list-style:none}
+.brt__feats li{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500;color:var(--sr-navy,#16205B)}
+.brt__feats svg{flex:none;color:#1E8E4E}
+@media (max-width:600px){.brt__tabs{display:flex;border-radius:16px}.brt__tabs button{flex:1 1 100%;justify-content:flex-start}}
+.brt__tabwrap{display:flex;justify-content:center}
+.brt__feats{justify-content:center}
+.brt .br-sub{text-align:center}
+
+/* "Compare FD Rates by Tenure" line chart */
+.rc{margin:var(--space-6,24px) 0}
+.rc h2{margin:0 0 4px}
+.rc__picks{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;border:0}
+.rc__pick{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:9999px;
+  border:1px solid var(--sr-rule,#E5DCCC);background:#fff;font-size:14px;font-weight:500;color:var(--sr-text-2,#3B4170);cursor:pointer;
+  transition:border-color .15s,background .15s}
+.rc__pick:hover{border-color:var(--sr-navy,#16205B)}
+.rc__pick input{width:16px;height:16px;margin:0;accent-color:var(--sr-navy,#16205B)}
+.rc__pick:has(input:checked){border-color:var(--sr-navy,#16205B);background:var(--sr-honey-light,#FFF1EA);color:var(--sr-ink,#0C1240)}
+.rc__pick:has(input:focus-visible){outline:2px solid var(--sr-orange,#FF4A00);outline-offset:2px}
+.rc__key{flex:none;display:inline-block;width:16px;height:3px;border-radius:2px}
+.rc__hint{min-height:20px;margin:6px 0 0;font-size:13px;color:var(--sr-ember,#C93A00)}
+.rc__plot{position:relative;margin-top:4px}
+.rc__plot svg{display:block;max-width:100%;height:auto;overflow:visible;font-family:var(--font-family-body,Inter,system-ui,sans-serif)}
+.rc__grid{stroke:#ECE6DA;stroke-width:1}
+.rc__axis{font-size:12px;fill:var(--sr-muted,#5A6084)}
+.rc__axis--title{font-weight:600}
+.rc__end{font-size:12px;font-weight:600;fill:var(--sr-ink,#0C1240)}
+.rc__cross{stroke:var(--sr-navy,#16205B);stroke-width:1;stroke-dasharray:3 3}
+.rc__dot{transition:r .12s}
+.rc__hit{cursor:crosshair;outline:none}
+.rc__hit:focus-visible{stroke:rgba(255,74,0,.45);stroke-width:1;stroke-dasharray:4 4}
+.rc__tip{position:absolute;top:8px;z-index:2;min-width:200px;padding:10px 12px;border-radius:10px;background:#fff;
+  border:1px solid var(--sr-rule,#E5DCCC);box-shadow:0 8px 24px rgba(22,32,91,.14);font-size:13px;pointer-events:none}
+.rc__tip-h{margin-bottom:6px;font-size:12px;font-weight:600;color:var(--sr-muted,#5A6084)}
+.rc__tip-row{display:flex;align-items:center;gap:8px;padding:2px 0;color:var(--sr-text-2,#3B4170)}
+.rc__tip-row strong{min-width:84px;font-size:14px;color:var(--sr-ink,#0C1240)}
+.rc__table{margin-top:12px}
+.rc__table summary{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--sr-ember,#C93A00);cursor:pointer}
+.rc__table td,.rc__table th{white-space:nowrap}
+@media (max-width:600px){.rc__pick{font-size:13px;padding:0 12px}}
+.rc__key{background:currentColor}
+.rc__key--dash{background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 9px)}
+.rc__groups{display:grid;gap:18px;margin-top:18px}
+@media (min-width:860px){.rc__groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
+.rc__group{margin:0;padding:16px;border:1px solid var(--sr-rule,#E5DCCC);border-radius:14px;background:var(--sr-paper,#FBF6EE);min-width:0}
+.rc__glabel{display:flex;align-items:center;gap:10px;padding:0;margin:0 0 10px;font-size:13px;font-weight:700;letter-spacing:.04em;
+  text-transform:uppercase;color:var(--sr-navy,#16205B)}
+fieldset.rc__group>.rc__glabel{float:left;width:100%}
+fieldset.rc__group>.rc__picks{clear:both}
+.rc__line{display:inline-block;width:22px;height:0;border-top:2.5px solid var(--sr-navy,#16205B)}
+.rc__line--dash{border-top-style:dashed}
+.rc__group .rc__picks{margin:0}
+.rc__addrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.rc__select{flex:1 1 240px;min-height:44px;font-size:15px}
+.rc__count{font-size:13px;color:var(--sr-muted,#5A6084);white-space:nowrap}
+.rc__group .rc__select{width:100%}
+.rc__group .rc__picks:not(:empty){margin-top:10px}
+.rc__status{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;min-height:22px;margin:10px 0 0}
+.rc__status .rc__hint{margin:0;min-height:0}
+.rc__chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 4px 0 14px;border-radius:9999px;
+  border:1px solid var(--sr-navy,#16205B);background:#fff;font-size:14px;font-weight:500;color:var(--sr-ink,#0C1240)}
+.rc__x{display:grid;place-items:center;width:32px;height:32px;border:0;border-radius:50%;background:none;font-size:20px;line-height:1;
+  color:var(--sr-muted,#5A6084);cursor:pointer}
+.rc__x:hover{background:var(--sr-honey-light,#FFF1EA);color:var(--sr-ember,#C93A00)}
+.rc__x:focus-visible{outline:2px solid var(--sr-orange,#FF4A00)}
+.rc__tip-row.is-na{color:var(--sr-muted,#5A6084)}
+.rc__tip-row.is-na strong{color:var(--sr-muted,#5A6084);font-weight:500}
+.rc__tag{margin-left:auto;padding:1px 7px;border-radius:9999px;background:var(--sr-honey-light,#FFF1EA);font-size:11px;font-style:normal;
+  font-weight:600;color:var(--sr-ember,#C93A00);white-space:nowrap}
+.rc__tip{min-width:260px}
+
+/* FD Guide pages: same navy hero */
+.brh .lede{color:rgba(255,255,255,.86)}
+.brh .asof{color:rgba(255,255,255,.68)}
+.brh .lede::before{content:"";display:block;width:56px;height:3px;margin:0 0 16px;border-radius:2px;background:var(--sr-orange,#FF4A00)}
+/* FD Guide: "Download the Complete FD Guide" panel under FDs in Brief */
+.fg-dl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin:24px 0 8px;padding:20px 24px;border:1px solid #FFB48F;border-radius:14px;background:var(--sr-honey-light,#FFF1EA);box-shadow:inset 4px 0 0 var(--sr-orange,#FF4A00)}
+.fg-dl__txt{flex:1 1 260px;min-width:0}
+.fg-dl__t{margin:0;font-size:18px;font-weight:700;color:var(--sr-ink,#0C1240)}
+.fg-dl__s{margin:4px 0 0;font-size:14px;color:var(--sr-text-2,#3B4170)}
+.fg-dl__btn{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+@media (max-width:600px){.fg-dl{padding:16px}.fg-dl__btn{width:100%;justify-content:center;white-space:normal}}
+
+/* Compare tick in each rate row, and the compare tray */
+.rc__add{display:inline-flex;align-items:center;gap:8px;margin-top:8px;min-height:32px;padding:0 4px;border:0;background:none;font:600 13px Inter,Arial,sans-serif;color:var(--sr-navy,#16205B);cursor:pointer;white-space:nowrap}
+.rc__addi{position:relative;flex:none;width:20px;height:20px;border:2px solid #A9AFCB;border-radius:6px;background:#fff;transition:background .15s,border-color .15s}
+.rc__add:hover .rc__addi{border-color:var(--sr-orange,#FF4A00)}
+.rc__add:focus-visible{outline:3px solid var(--sr-orange,#FF4A00);outline-offset:2px;border-radius:6px}
+.rc__add.is-on{color:var(--sr-ember,#C93A00)}
+.rc__add.is-on .rc__addi{background:var(--sr-orange,#FF4A00);border-color:var(--sr-orange,#FF4A00)}
+.rc__add.is-on .rc__addi::after{content:"";position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+tr:has(.rc__add.is-on) td{background:#FFF8F4}
+.rct{position:fixed;right:16px;bottom:62px;left:auto;z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;width:min(300px,calc(100% - 32px));padding:10px 12px;border-radius:14px;background:var(--sr-navy,#16205B);color:#fff;box-shadow:0 8px 24px rgba(12,18,64,.35);animation:rct-in .25s ease-out}
+@keyframes rct-in{from{opacity:0;transform:translateY(12px)}}
+.rct[hidden]{display:none}
+.rct__head{flex:1;display:flex;align-items:baseline;gap:8px;line-height:1.25}
+.rct__head b{font-size:13px}
+.rct__n{font-size:12px;color:#B9C0EA}
+.rct__list{display:none}
+.rct__list::-webkit-scrollbar{display:none}
+.rct__chip{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:26px;padding:0 3px 0 9px;border-radius:999px;background:rgba(255,255,255,.12);font-size:12px;font-weight:600}
+.rct__chip .rc__key{background:currentColor;border-radius:50%;width:10px;height:10px;display:inline-block}
+.rct__x{width:20px;height:20px;border:0;border-radius:50%;background:transparent;color:#fff;font-size:16px;line-height:1;cursor:pointer}
+.rct__x:hover{background:rgba(255,255,255,.25)}
+.rct__msg{position:absolute;left:0;right:0;bottom:calc(100% + 8px);margin:0;padding:8px 12px;border-radius:10px;background:var(--sr-ember,#C93A00);font-size:13px}
+.rct__go{flex:none;padding:6px 12px;border-radius:8px;background:var(--sr-orange,#FF4A00);color:#fff;font-weight:700;font-size:12.5px;text-decoration:none;white-space:nowrap}
+.rct__go:hover{background:var(--sr-ember,#C93A00);color:#fff}
+@media (max-width:600px){.rct{right:10px;bottom:56px}}
+
+/* Rate tables, redesigned */
+.br-page .table-wrap{border:1px solid var(--sr-rule,#E5DCCC);border-radius:16px;background:#fff;box-shadow:0 1px 2px rgba(12,18,64,.05);overflow:auto}
+.br-t{border-collapse:separate;border-spacing:0;width:100%;box-shadow:none}
+.br-t thead th{position:sticky;top:0;padding:14px 16px;background:var(--sr-navy,#16205B);border:0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;text-align:left}
+.br-t thead th:not(:first-child):not(:nth-child(2)){text-align:center}
+.br-t tbody td{padding:16px;border:0;border-bottom:1px solid #F0E9DC;vertical-align:middle;font-size:15px;color:var(--sr-text-2,#3B4170);background:#fff;transition:background .12s}
+.br-t tbody tr:last-child td{border-bottom:0}
+.br-t tbody tr:hover td{background:#FFFAF6}
+.br-t td.br-first{min-width:230px;padding-left:20px}
+.br-t .br-name{display:block;font-size:16px;font-weight:700;color:var(--sr-ink,#0C1240)}
+.br-t .br-badges{gap:6px;margin-top:6px}
+.br-t .badge{padding:2px 9px;border-radius:999px;background:#EEF0FA;font-size:11.5px;font-weight:600;color:var(--sr-navy,#16205B)}
+.br-t .status{font-size:11.5px}
+.br-t td[data-label="Rates w.e.f."]{font-size:13px;color:var(--sr-muted,#5A6084)}
+/* rate cells */
+.br-t td[data-label$="Months"]{text-align:center;font-weight:700;font-variant-numeric:tabular-nums;color:var(--sr-navy,#16205B)}
+.br-t td[data-label$="Months"]:empty,.br-t td.is-na{color:#B7B2A6;font-weight:500}
+.br-t td.br-m{background:#FCFAF6}
+/* actions */
+.br-t td[data-label="Details"],.br-t td[data-label="Source"]{text-align:right;white-space:nowrap}
+.br-t .btn.btn-secondary{min-height:38px;padding:0 16px;border-radius:999px;font-size:13.5px;font-weight:700;border:1px solid var(--sr-navy,#16205B);color:var(--sr-navy,#16205B);background:#fff}
+.br-t .btn.btn-secondary:hover{background:var(--sr-navy,#16205B);color:#fff}
+.br-t td[data-label="Source"] a{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--sr-navy,#16205B);text-decoration:none;border-bottom:1px solid #C9CEE8}
+.br-t td[data-label="Source"] a::after{content:"\2197";font-size:12px;color:var(--sr-orange,#FF4A00)}
+.br-t td[data-label="Source"] a:hover{color:var(--sr-ember,#C93A00);border-color:currentColor}
+/* group heading */
+.br-grp>h2{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:22px}
+.br-grp>h2 .br-count{padding:3px 12px;border-radius:999px;background:var(--sr-honey-light,#FFF1EA);font-size:13px;font-weight:700;color:var(--sr-ember,#C93A00)}
+/* first column stays visible when the table scrolls sideways */
+@media (min-width:768px){.br-t tbody td:first-child,.br-t thead th:first-child{position:sticky;left:0;z-index:2}.br-t thead th:first-child{background:var(--sr-navy,#16205B)}.br-t tbody td:first-child{box-shadow:1px 0 0 #F0E9DC}}
+@media (max-width:767px){
+  .br-page .table-wrap{border:0;background:none;box-shadow:none;overflow:visible}
+  .br-t tbody tr{display:block;margin-bottom:14px;border:1px solid var(--sr-rule,#E5DCCC);border-radius:14px;background:#fff;overflow:hidden}
+  .br-t tbody td{border-bottom:1px solid #F5EFE4}
+  .br-t td[data-label$="Months"]{text-align:right}
+}

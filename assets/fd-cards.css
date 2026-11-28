@@ -1,0 +1,66 @@
+/* "FDs We Offer" cards: restyled only; the card content is unchanged.
+   Two cards per row on wide screens, rate panel highlighted, "View details" as a button. */
+
+/* group heading: Banks / Housing Finance Companies / NBFCs */
+#fdCards .fd-kind{display:flex;align-items:center;gap:12px;margin:36px 0 14px;font-family:var(--font-family-body,Inter,system-ui,sans-serif);
+  font-size:16px;font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--sr-ember,#C93A00)}
+#fdCards .fd-kind::after{content:"";flex:1;height:1px;background:var(--sr-rule,#E5DCCC)}
+#fdCards .fd-kind:first-child{margin-top:8px}
+
+#fdCards .list{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+@media (min-width:900px){#fdCards .list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* card */
+#fdCards .ncd-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--sr-rule,#E5DCCC);border-radius:16px;background:#fff;
+  box-shadow:0 1px 2px rgba(22,32,91,.04),0 6px 18px rgba(22,32,91,.06);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+#fdCards .ncd-card::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--sr-navy,#16205B),var(--sr-orange,#FF4A00));
+  opacity:.25;transition:opacity .2s ease}
+#fdCards .ncd-card:hover{transform:translateY(-4px);border-color:var(--sr-navy,#16205B);box-shadow:0 14px 32px rgba(22,32,91,.14)}
+#fdCards .ncd-card:hover::before{opacity:1}
+#fdCards .ncd-card:focus-visible{outline:3px solid var(--sr-orange,#FF4A00);outline-offset:3px}
+
+/* logo + name */
+#fdCards .ncd-card__top{align-items:center;gap:16px;padding:20px 22px 0}
+#fdCards .ncd-card__name h4{font-family:var(--font-family-display,"Source Serif 4",Georgia,serif);font-size:21px;font-weight:600;line-height:1.25;
+  white-space:normal;color:var(--sr-ink,#0C1240)}
+#fdCards .ncd-card__name p{margin-top:4px;font-size:13px;line-height:1.45;color:var(--sr-muted,#5A6084)}
+
+/* badges */
+#fdCards .fd-badges{display:flex;flex-wrap:wrap;gap:6px;padding:14px 22px 0}
+
+/* stats strip: minimum | tenure | rate */
+#fdCards .ncd-card__stats{display:grid;grid-template-columns:1fr 1fr 1.25fr;align-items:stretch;gap:0;margin:18px 22px 0;padding:0;
+  border:1px solid var(--sr-rule,#E5DCCC);border-radius:12px;background:var(--sr-paper,#FBF6EE);overflow:hidden}
+#fdCards .st{justify-content:center;gap:3px;padding:14px 16px}
+#fdCards .st+.st{border-left:1px solid var(--sr-rule,#E5DCCC)}
+#fdCards .st strong{font-size:16px;font-weight:700;color:var(--sr-ink,#0C1240)}
+#fdCards .st span{order:-1;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--sr-muted,#5A6084)}
+#fdCards .st-yield{background:var(--sr-honey-light,#FFF1EA)}
+#fdCards .st-yield strong{font-family:var(--font-family-display,"Source Serif 4",Georgia,serif);font-size:24px;font-weight:700;line-height:1.1;
+  color:var(--sr-ember,#C93A00)}
+#fdCards .st-yield span{font-size:11px;color:var(--sr-ember,#C93A00)}
+
+/* footer: date chip left, View details button right */
+#fdCards .ncd-card__foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding:16px 22px 20px;border-top:0}
+#fdCards .ncd-card__foot>span:empty{display:none}
+#fdCards .cd{padding:4px 10px;border:1px solid var(--sr-rule,#E5DCCC);background:#fff;color:var(--sr-muted,#5A6084);font-size:12px}
+#fdCards .vd{gap:6px;min-height:40px;padding:0 16px;border-radius:9999px;background:var(--sr-navy,#16205B);color:#fff;font-size:14px;font-weight:600;
+  transition:background .2s ease}
+#fdCards .vd svg{transition:transform .2s ease}
+#fdCards .ncd-card:hover .vd{background:var(--sr-orange,#FF4A00)}
+#fdCards .ncd-card:hover .vd svg{transform:translateX(3px)}
+
+@media (max-width:520px){
+  #fdCards .ncd-card__top{padding:18px 16px 0}
+  #fdCards .fd-badges{padding:12px 16px 0}
+  #fdCards .ncd-card__stats{grid-template-columns:1fr 1fr;margin:16px 16px 0}
+  #fdCards .st-yield{grid-column:1 / -1;border-left:0;border-top:1px solid var(--sr-rule,#E5DCCC)}
+  #fdCards .ncd-card__foot{padding:14px 16px 18px}
+}
+@media (prefers-reduced-motion:reduce){#fdCards .ncd-card,#fdCards .vd svg{transition:none}#fdCards .ncd-card:hover{transform:none}}
+/* keep Minimum visible on phones too; smaller logo on phones */
+#fdCards .st.st-d{display:flex}
+@media (max-width:520px){
+  #fdCards .ncd-card__top .tile.tile--logo{width:104px;height:44px}
+  #fdCards .ncd-card__name h4{font-size:19px}
+}
