@@ -179,7 +179,7 @@
 <div aria-label="Extra rate" class="frc__tg" role="group"><label class="frc__tick"><input id="frc-sen" type="checkbox"/><span class="frc__tickbox" aria-hidden="true"></span><span>Senior Citizen</span></label><label class="frc__tick"><input id="frc-wom" type="checkbox"/><span class="frc__tickbox" aria-hidden="true"></span><span>Woman Depositor</span></label></div><p class="frc__hint" hidden="" id="frc-hint" role="status"></p><p class="frc__warn" hidden="" id="frc-warn" role="status"></p>
 </div>
 <div class="frc__out">
-<div class="frc__meta"><p class="frc__rate" id="frc-rate"></p><a class="frc__link" href="#" id="frc-link">View FD</a><p class="frc__wef" id="frc-wef"></p></div>
+<div class="frc__meta"><p class="frc__rate" id="frc-rate"></p><a class="frc__link" href="#" id="frc-link">View FD</a></div>
 <div aria-live="polite" class="frc__sum">
 <div class="frc__chart"><div class="frc__dwrap"><svg aria-label="Invested amount and estimated returns" id="frc-donut" role="img" viewBox="0 0 180 180"></svg><div aria-hidden="true" class="frc__center" id="frc-center"><b>–</b><span></span></div></div>
 <div class="frc__legend"><button aria-pressed="false" class="frc__lg" data-k="inv" type="button"><i style="background:#16205B"></i><span>Invested Amount<small data-v="inv"></small></span></button><button aria-pressed="false" class="frc__lg" data-k="ret" type="button"><i style="background:#FF4A00"></i><span>Est. Returns<small data-v="ret"></small></span></button></div></div>
@@ -199,11 +199,11 @@
 <label class="fl" for="amt">Amount (₹, Optional)<input class="input" id="amt" inputmode="numeric" min="0" placeholder="100000" step="1000" type="number"/></label>
 </div>
 <div aria-label="Quick filters" class="fx-chips" role="group">
-<button aria-pressed="false" class="chip" data-chip="cum" type="button">Cumulative</button><button aria-pressed="false" class="chip" data-chip="top" type="button">Highest Interest Offered</button><button aria-pressed="false" class="chip" data-chip="long" type="button">Longest Tenure</button><button aria-pressed="false" class="chip" data-chip="senior" type="button">Senior Citizen</button><button aria-pressed="false" class="chip" data-chip="ins" type="button">Insured by DICGC (Banks)</button><button aria-pressed="false" class="chip" data-chip="1y" type="button">12 Months</button><button aria-pressed="false" class="chip" data-chip="3y" type="button">36 Months</button><button aria-pressed="false" class="chip" data-chip="5y" type="button">60 Months</button>
+<button aria-pressed="false" class="chip" data-chip="cum" type="button">At Maturity</button><button aria-pressed="false" class="chip" data-chip="top" type="button">Highest Interest Offered</button><button aria-pressed="false" class="chip" data-chip="long" type="button">Longest Tenure</button><button aria-pressed="false" class="chip" data-chip="senior" type="button">Senior Citizen</button><button aria-pressed="false" class="chip" data-chip="ins" type="button">Insured by DICGC (Banks)</button><button aria-pressed="false" class="chip" data-chip="1y" type="button">12 Months</button><button aria-pressed="false" class="chip" data-chip="3y" type="button">36 Months</button><button aria-pressed="false" class="chip" data-chip="5y" type="button">60 Months</button>
 </div>
 <div class="fx-a">
 <aside aria-label="Filters" class="fx-side" id="side">
-<fieldset><legend>Interest Payout</legend><label><input checked="" data-pay="" name="pay" type="radio" value="cumulative"/> Cumulative</label><label><input data-pay="" name="pay" type="radio" value="monthly"/> Monthly</label><label><input data-pay="" name="pay" type="radio" value="quarterly"/> Quarterly</label><label><input data-pay="" name="pay" type="radio" value="half-yearly"/> Half-Yearly</label><label><input data-pay="" name="pay" type="radio" value="yearly"/> Yearly</label></fieldset>
+<fieldset><legend>Interest Payout</legend><label><input checked="" data-pay="" name="pay" type="radio" value="cumulative"/> At Maturity</label><label><input data-pay="" name="pay" type="radio" value="monthly"/> Monthly</label><label><input data-pay="" name="pay" type="radio" value="quarterly"/> Quarterly</label><label><input data-pay="" name="pay" type="radio" value="half-yearly"/> Half-Yearly</label><label><input data-pay="" name="pay" type="radio" value="yearly"/> Yearly</label></fieldset>
 <fieldset><legend>Tenure</legend><label><input data-f="ten" type="checkbox" value="12m"/> 1 Year</label><label><input data-f="ten" type="checkbox" value="18m"/> 18 Months</label><label><input data-f="ten" type="checkbox" value="24m"/> 2 Years</label><label><input data-f="ten" type="checkbox" value="36m"/> 3 Years</label><label><input data-f="ten" type="checkbox" value="48m"/> 4 Years</label><label><input data-f="ten" type="checkbox" value="60m"/> 5 Years</label><label><input data-f="ten" type="checkbox" value="other"/> Other Tenures</label></fieldset>
 <fieldset><legend>Kind</legend><label><input data-f="kind" type="checkbox" value="Bank"/> Bank</label><label><input data-f="kind" type="checkbox" value="Small Finance Bank"/> Small Finance Bank</label><label><input data-f="kind" type="checkbox" value="NBFC"/> NBFC</label><label><input data-f="kind" type="checkbox" value="Housing Finance Company"/> Housing Finance Company</label></fieldset>
 <fieldset><legend>Company</legend><label><input data-f="co" type="checkbox" value="bajaj-finance"/> Bajaj Finance</label><label><input data-f="co" type="checkbox" value="shriram-finance"/> Shriram Finance</label><label><input data-f="co" type="checkbox" value="mahindra-finance"/> Mahindra Finance</label><label><input data-f="co" type="checkbox" value="icici-home-finance"/> ICICI Home Finance</label><label><input data-f="co" type="checkbox" value="lic-housing-finance"/> LIC Housing Finance</label><label><input data-f="co" type="checkbox" value="pnb-housing-finance"/> PNB Housing Finance</label><label><input data-f="co" type="checkbox" value="hdfc-bank"/> HDFC Bank</label><label><input data-f="co" type="checkbox" value="utkarsh-small-finance-bank"/> Utkarsh Small Finance Bank</label></fieldset>
@@ -220,301 +220,301 @@
 </div>
 </div>
 <div class="table-wrap" id="tableWrap"><table class="table table-hover table-stack" id="plans">
-<thead><tr><th scope="col">Company</th><th scope="col">Tenure</th><th scope="col">Payout</th><th scope="col">Interest Rate</th><th scope="col">Effective Yield</th><th scope="col">Minimum</th><th scope="col">Rates w.e.f.</th></tr></thead>
+<thead><tr><th scope="col">Company</th><th scope="col">Tenure</th><th scope="col">Payout</th><th scope="col">Interest Rate</th><th scope="col">Effective Yield</th><th scope="col">Minimum</th></tr></thead>
 <tbody><tr>
 <td data-label="Company"><a class="fx-co" href="../utkarsh-small-finance-bank/index.html?plan=666d-cumulative&amp;as=individual">Utkarsh Small Finance Bank</a><span class="fx-badges"><span class="badge">Small Finance Bank</span><span class="status status-success">DICGC insured</span></span></td>
-<td data-label="Tenure">666 days</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">666 days</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">8.10% p.a.</span></td>
 <td data-label="Effective Yield">8.64%</td>
-<td data-label="Minimum">₹1,000</td><td data-label="Rates w.e.f.">5 May 2026</td></tr><tr>
+<td data-label="Minimum">₹1,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../utkarsh-small-finance-bank/index.html?plan=24m-cumulative&amp;as=individual">Utkarsh Small Finance Bank</a><span class="fx-badges"><span class="badge">Small Finance Bank</span><span class="status status-success">DICGC insured</span></span></td>
-<td data-label="Tenure">2 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">2 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.50% p.a.</span></td>
 <td data-label="Effective Yield">8.01%</td>
-<td data-label="Minimum">₹1,000</td><td data-label="Rates w.e.f.">5 May 2026</td></tr><tr>
+<td data-label="Minimum">₹1,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../shriram-finance/index.html?plan=36m-cumulative&amp;as=individual">Shriram Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +3</span></span></td>
-<td data-label="Tenure">3 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">3 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.50% p.a.</span></td>
 <td data-label="Effective Yield">8.07%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">2 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../utkarsh-small-finance-bank/index.html?plan=36m-cumulative&amp;as=individual">Utkarsh Small Finance Bank</a><span class="fx-badges"><span class="badge">Small Finance Bank</span><span class="status status-success">DICGC insured</span></span></td>
-<td data-label="Tenure">3 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">3 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.50% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹1,000</td><td data-label="Rates w.e.f.">5 May 2026</td></tr><tr>
+<td data-label="Minimum">₹1,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../shriram-finance/index.html?plan=48m-cumulative&amp;as=individual">Shriram Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +3</span></span></td>
-<td data-label="Tenure">4 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">4 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.50% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">2 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../shriram-finance/index.html?plan=60m-cumulative&amp;as=individual">Shriram Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +3</span></span></td>
-<td data-label="Tenure">5 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">5 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.50% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">2 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../mahindra-finance/index.html?plan=48m-cumulative&amp;as=individual">Mahindra Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">4 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">4 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.45% p.a.</span></td>
 <td data-label="Effective Yield">8.32%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">22 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../mahindra-finance/index.html?plan=60m-cumulative&amp;as=individual">Mahindra Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">5 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">5 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.45% p.a.</span></td>
 <td data-label="Effective Yield">8.65%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">22 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../bajaj-finance/index.html?plan=36m-cumulative&amp;as=individual">Bajaj Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">3 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">3 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.40% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹15,000</td><td data-label="Rates w.e.f.">1 May 2026</td></tr><tr>
+<td data-label="Minimum">₹15,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../mahindra-finance/index.html?plan=36m-cumulative&amp;as=individual">Mahindra Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">3 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">3 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.40% p.a.</span></td>
 <td data-label="Effective Yield">7.96%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">22 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../mahindra-finance/index.html?plan=42m-cumulative&amp;as=individual">Mahindra Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">42 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">42 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.40% p.a.</span></td>
 <td data-label="Effective Yield">8.11%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">22 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../bajaj-finance/index.html?plan=48m-cumulative&amp;as=individual">Bajaj Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">4 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">4 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.40% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹15,000</td><td data-label="Rates w.e.f.">1 May 2026</td></tr><tr>
+<td data-label="Minimum">₹15,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../bajaj-finance/index.html?plan=60m-cumulative&amp;as=individual">Bajaj Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">5 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">5 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.40% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹15,000</td><td data-label="Rates w.e.f.">1 May 2026</td></tr><tr>
+<td data-label="Minimum">₹15,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../icici-home-finance/index.html?plan=45m-cumulative&amp;as=individual">ICICI Home Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable +2</span></span></td>
-<td data-label="Tenure">45 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">45 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.35% p.a.</span></td>
 <td data-label="Effective Yield">8.13%</td>
-<td data-label="Minimum">₹10,000</td><td data-label="Rates w.e.f.">6 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹10,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=60m-cumulative&amp;as=individual&amp;series=sanchay">LIC Housing Finance · Sanchay Public Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">5 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">5 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.35% p.a.</span></td>
 <td data-label="Effective Yield">8.51%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../icici-home-finance/index.html?plan=39m-cumulative&amp;as=individual">ICICI Home Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable +2</span></span></td>
-<td data-label="Tenure">39 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">39 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.30% p.a.</span></td>
 <td data-label="Effective Yield">7.92%</td>
-<td data-label="Minimum">₹10,000</td><td data-label="Rates w.e.f.">6 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹10,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../utkarsh-small-finance-bank/index.html?plan=18m-cumulative&amp;as=individual">Utkarsh Small Finance Bank</a><span class="fx-badges"><span class="badge">Small Finance Bank</span><span class="status status-success">DICGC insured</span></span></td>
-<td data-label="Tenure">18 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">18 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.25% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹1,000</td><td data-label="Rates w.e.f.">5 May 2026</td></tr><tr>
+<td data-label="Minimum">₹1,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../utkarsh-small-finance-bank/index.html?plan=48m-cumulative&amp;as=individual">Utkarsh Small Finance Bank</a><span class="fx-badges"><span class="badge">Small Finance Bank</span><span class="status status-success">DICGC insured</span></span></td>
-<td data-label="Tenure">4 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">4 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.25% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹1,000</td><td data-label="Rates w.e.f.">5 May 2026</td></tr><tr>
+<td data-label="Minimum">₹1,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=60m-cumulative&amp;as=individual&amp;series=green">LIC Housing Finance · Green Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">5 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">5 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.25% p.a.</span></td>
 <td data-label="Effective Yield">8.38%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../pnb-housing-finance/index.html?plan=60m-cumulative&amp;as=individual">PNB Housing Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">CARE AAA; Stable +1</span></span></td>
-<td data-label="Tenure">5 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">5 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.25% p.a.</span></td>
 <td data-label="Effective Yield">8.38%</td>
-<td data-label="Minimum">₹25,000</td><td data-label="Rates w.e.f.">23 Jun 2026</td></tr><tr>
+<td data-label="Minimum">₹25,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=36m-cumulative&amp;as=individual&amp;series=sanchay">LIC Housing Finance · Sanchay Public Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">3 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">3 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.20% p.a.</span></td>
 <td data-label="Effective Yield">7.73%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../icici-home-finance/index.html?plan=48m-cumulative&amp;as=individual">ICICI Home Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable +2</span></span></td>
-<td data-label="Tenure">4 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">4 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.20% p.a.</span></td>
 <td data-label="Effective Yield">7.77%</td>
-<td data-label="Minimum">₹10,000</td><td data-label="Rates w.e.f.">6 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹10,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../icici-home-finance/index.html?plan=60m-cumulative&amp;as=individual">ICICI Home Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable +2</span></span></td>
-<td data-label="Tenure">5 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">5 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.20% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹10,000</td><td data-label="Rates w.e.f.">6 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹10,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../shriram-finance/index.html?plan=24m-cumulative&amp;as=individual">Shriram Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +3</span></span></td>
-<td data-label="Tenure">2 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">2 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.10% p.a.</span></td>
 <td data-label="Effective Yield">7.35%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">2 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../icici-home-finance/index.html?plan=36m-cumulative&amp;as=individual">ICICI Home Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable +2</span></span></td>
-<td data-label="Tenure">3 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">3 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.10% p.a.</span></td>
 <td data-label="Effective Yield">7.39%</td>
-<td data-label="Minimum">₹10,000</td><td data-label="Rates w.e.f.">6 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹10,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=36m-cumulative&amp;as=individual&amp;series=green">LIC Housing Finance · Green Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">3 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">3 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.10% p.a.</span></td>
 <td data-label="Effective Yield">7.62%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../pnb-housing-finance/index.html?plan=36m-cumulative&amp;as=individual">PNB Housing Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">CARE AAA; Stable +1</span></span></td>
-<td data-label="Tenure">3 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">3 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.10% p.a.</span></td>
 <td data-label="Effective Yield">7.62%</td>
-<td data-label="Minimum">₹25,000</td><td data-label="Rates w.e.f.">23 Jun 2026</td></tr><tr>
+<td data-label="Minimum">₹25,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../pnb-housing-finance/index.html?plan=48m-cumulative&amp;as=individual">PNB Housing Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">CARE AAA; Stable +1</span></span></td>
-<td data-label="Tenure">4 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">4 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.10% p.a.</span></td>
 <td data-label="Effective Yield">7.89%</td>
-<td data-label="Minimum">₹25,000</td><td data-label="Rates w.e.f.">23 Jun 2026</td></tr><tr>
+<td data-label="Minimum">₹25,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../shriram-finance/index.html?plan=18m-cumulative&amp;as=individual">Shriram Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +3</span></span></td>
-<td data-label="Tenure">18 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">18 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.05% p.a.</span></td>
 <td data-label="Effective Yield">7.17%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">2 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../utkarsh-small-finance-bank/index.html?plan=60m-cumulative&amp;as=individual">Utkarsh Small Finance Bank</a><span class="fx-badges"><span class="badge">Small Finance Bank</span><span class="status status-success">DICGC insured</span></span></td>
-<td data-label="Tenure">5 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">5 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">7.00% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹1,000</td><td data-label="Rates w.e.f.">5 May 2026</td></tr><tr>
+<td data-label="Minimum">₹1,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../icici-home-finance/index.html?plan=24m-cumulative&amp;as=individual">ICICI Home Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable +2</span></span></td>
-<td data-label="Tenure">2 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">2 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.95% p.a.</span></td>
 <td data-label="Effective Yield">7.08%</td>
-<td data-label="Minimum">₹10,000</td><td data-label="Rates w.e.f.">6 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹10,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=24m-cumulative&amp;as=individual&amp;series=sanchay">LIC Housing Finance · Sanchay Public Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">2 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">2 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.95% p.a.</span></td>
 <td data-label="Effective Yield">7.19%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../icici-home-finance/index.html?plan=12m-cumulative&amp;as=individual">ICICI Home Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable +2</span></span></td>
-<td data-label="Tenure">1 year</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">1 year</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">6.75%</td>
-<td data-label="Minimum">₹10,000</td><td data-label="Rates w.e.f.">6 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹10,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../shriram-finance/index.html?plan=12m-cumulative&amp;as=individual">Shriram Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +3</span></span></td>
-<td data-label="Tenure">1 year</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">1 year</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">6.85%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">2 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../bajaj-finance/index.html?plan=18m-cumulative&amp;as=individual">Bajaj Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">18 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">18 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">7.01%</td>
-<td data-label="Minimum">₹15,000</td><td data-label="Rates w.e.f.">1 May 2026</td></tr><tr>
+<td data-label="Minimum">₹15,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../icici-home-finance/index.html?plan=18m-cumulative&amp;as=individual">ICICI Home Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable +2</span></span></td>
-<td data-label="Tenure">18 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">18 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹10,000</td><td data-label="Rates w.e.f.">6 Jul 2026</td></tr><tr>
+<td data-label="Minimum">₹10,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=18m-cumulative&amp;as=individual&amp;series=sanchay">LIC Housing Finance · Sanchay Public Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">18 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">18 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">7.01%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../bajaj-finance/index.html?plan=24m-cumulative&amp;as=individual">Bajaj Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">2 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">2 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹15,000</td><td data-label="Rates w.e.f.">1 May 2026</td></tr><tr>
+<td data-label="Minimum">₹15,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=24m-cumulative&amp;as=individual&amp;series=green">LIC Housing Finance · Green Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">2 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">2 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">7.08%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../mahindra-finance/index.html?plan=24m-cumulative&amp;as=individual">Mahindra Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">2 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">2 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">7.08%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">22 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../pnb-housing-finance/index.html?plan=24m-cumulative&amp;as=individual">PNB Housing Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">CARE AAA; Stable +1</span></span></td>
-<td data-label="Tenure">2 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">2 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">7.08%</td>
-<td data-label="Minimum">₹25,000</td><td data-label="Rates w.e.f.">23 Jun 2026</td></tr><tr>
+<td data-label="Minimum">₹25,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../mahindra-finance/index.html?plan=30m-cumulative&amp;as=individual">Mahindra Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">30 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">30 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.85% p.a.</span></td>
 <td data-label="Effective Yield">7.21%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">22 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=15m-cumulative&amp;as=individual&amp;series=sanchay">LIC Housing Finance · Sanchay Public Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">15 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">15 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.75% p.a.</span></td>
 <td data-label="Effective Yield">6.84%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=18m-cumulative&amp;as=individual&amp;series=green">LIC Housing Finance · Green Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">18 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">18 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.75% p.a.</span></td>
 <td data-label="Effective Yield">6.90%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=12m-cumulative&amp;as=individual&amp;series=sanchay">LIC Housing Finance · Sanchay Public Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">1 year</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">1 year</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.70% p.a.</span></td>
 <td data-label="Effective Yield">6.70%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../pnb-housing-finance/index.html?plan=12m-cumulative&amp;as=individual">PNB Housing Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">CARE AAA; Stable +1</span></span></td>
-<td data-label="Tenure">1 year</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">1 year</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.70% p.a.</span></td>
 <td data-label="Effective Yield">6.70%</td>
-<td data-label="Minimum">₹25,000</td><td data-label="Rates w.e.f.">23 Jun 2026</td></tr><tr>
+<td data-label="Minimum">₹25,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../pnb-housing-finance/index.html?plan=18m-cumulative&amp;as=individual">PNB Housing Finance</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">CARE AAA; Stable +1</span></span></td>
-<td data-label="Tenure">18 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">18 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.70% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹25,000</td><td data-label="Rates w.e.f.">23 Jun 2026</td></tr><tr>
+<td data-label="Minimum">₹25,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../bajaj-finance/index.html?plan=12m-cumulative&amp;as=individual">Bajaj Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">1 year</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">1 year</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.60% p.a.</span></td>
 <td data-label="Effective Yield">6.60%</td>
-<td data-label="Minimum">₹15,000</td><td data-label="Rates w.e.f.">1 May 2026</td></tr><tr>
+<td data-label="Minimum">₹15,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../lic-housing-finance/index.html?plan=12m-cumulative&amp;as=individual&amp;series=green">LIC Housing Finance · Green Deposit</a><span class="fx-badges"><span class="badge">Housing Finance Company</span><span class="badge">Crisil AAA/Stable</span></span></td>
-<td data-label="Tenure">1 year</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">1 year</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.60% p.a.</span></td>
 <td data-label="Effective Yield">6.60%</td>
-<td data-label="Minimum">₹20,000</td><td data-label="Rates w.e.f.">1 Sep 2026</td></tr><tr>
+<td data-label="Minimum">₹20,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../mahindra-finance/index.html?plan=12m-cumulative&amp;as=individual">Mahindra Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">1 year</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">1 year</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.60% p.a.</span></td>
 <td data-label="Effective Yield">6.60%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">22 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../mahindra-finance/index.html?plan=18m-cumulative&amp;as=individual">Mahindra Finance</a><span class="fx-badges"><span class="badge">NBFC</span><span class="badge">Crisil AAA/Stable +1</span></span></td>
-<td data-label="Tenure">18 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">18 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.60% p.a.</span></td>
 <td data-label="Effective Yield">6.71%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">22 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../hdfc-bank/index.html?plan=48m-cumulative&amp;as=individual">HDFC Bank</a><span class="fx-badges"><span class="badge">Bank</span><span class="status status-success">DICGC insured</span><span class="badge">CARE AAA; Stable +3</span></span></td>
-<td data-label="Tenure">4 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">4 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.50% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">19 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../hdfc-bank/index.html?plan=60m-cumulative&amp;as=individual">HDFC Bank</a><span class="fx-badges"><span class="badge">Bank</span><span class="status status-success">DICGC insured</span><span class="badge">CARE AAA; Stable +3</span></span></td>
-<td data-label="Tenure">5 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">5 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.50% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">19 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../hdfc-bank/index.html?plan=18m-cumulative&amp;as=individual">HDFC Bank</a><span class="fx-badges"><span class="badge">Bank</span><span class="status status-success">DICGC insured</span><span class="badge">CARE AAA; Stable +3</span></span></td>
-<td data-label="Tenure">18 months</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">18 months</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.45% p.a.</span></td>
 <td data-label="Effective Yield">6.72%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">19 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../hdfc-bank/index.html?plan=24m-cumulative&amp;as=individual">HDFC Bank</a><span class="fx-badges"><span class="badge">Bank</span><span class="status status-success">DICGC insured</span><span class="badge">CARE AAA; Stable +3</span></span></td>
-<td data-label="Tenure">2 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">2 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.45% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">19 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../hdfc-bank/index.html?plan=36m-cumulative&amp;as=individual">HDFC Bank</a><span class="fx-badges"><span class="badge">Bank</span><span class="status status-success">DICGC insured</span><span class="badge">CARE AAA; Stable +3</span></span></td>
-<td data-label="Tenure">3 years</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">3 years</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.45% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">19 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../hdfc-bank/index.html?plan=12m-cumulative&amp;as=individual">HDFC Bank</a><span class="fx-badges"><span class="badge">Bank</span><span class="status status-success">DICGC insured</span><span class="badge">CARE AAA; Stable +3</span></span></td>
-<td data-label="Tenure">1 year</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">1 year</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.25% p.a.</span></td>
 <td data-label="Effective Yield">6.40%</td>
-<td data-label="Minimum">₹5,000</td><td data-label="Rates w.e.f.">19 May 2026</td></tr><tr>
+<td data-label="Minimum">₹5,000</td></tr><tr>
 <td data-label="Company"><a class="fx-co" href="../utkarsh-small-finance-bank/index.html?plan=12m-cumulative&amp;as=individual">Utkarsh Small Finance Bank</a><span class="fx-badges"><span class="badge">Small Finance Bank</span><span class="status status-success">DICGC insured</span></span></td>
-<td data-label="Tenure">1 year</td><td data-label="Payout">Cumulative</td>
+<td data-label="Tenure">1 year</td><td data-label="Payout">At Maturity</td>
 <td data-label="Interest Rate"><span class="fx-rate">6.00% p.a.</span></td>
 <td data-label="Effective Yield">–</td>
-<td data-label="Minimum">₹1,000</td><td data-label="Rates w.e.f.">5 May 2026</td></tr></tbody>
+<td data-label="Minimum">₹1,000</td></tr></tbody>
 </table></div>
 <div id="contact"></div>
-<p class="meta" id="yieldNote">Effective yield is the average yearly gain on a cumulative deposit, counting compounding, before tax. Rates and terms as on 3 Oct 2026; each company's card is dated in the Rates w.e.f. column.</p>
+<p class="meta" id="yieldNote">Effective yield is the average yearly gain on a cumulative deposit, counting compounding, before tax. Rates and terms as on 3 Oct 2026.</p>
 </section>
 </div>
 <section aria-label="Notes" class="fd-legal">
@@ -682,7 +682,7 @@ function fdTarget(sc, target, rate, start, unit, ten, mrate, mn, step) {
 }
 
   var P = {"terms": [{"slug": "bajaj-finance", "short": "Bajaj Finance", "bank": false, "offered": ["individual", "minor", "nri", "nri-minor", "proprietorship", "company", "huf", "aop", "boi", "firm", "trust"], "contact": ["government", "ajp", "local-authority", "llp"], "groups": {"default": "general", "trust": "trusts", "aop": "trusts", "boi": "trusts"}, "schedule": {"method": "fractional", "pay_on": {"monthly": "month-end", "quarterly": ["03-31", "06-30", "09-30", "12-31"], "half-yearly": ["03-31", "09-30"], "yearly": ["03-31"]}, "day_count": "actual", "amounts": "days", "inclusive": true}, "series": [{"id": "regular", "name": "Bajaj Finance Fixed Deposit", "norates": false, "only": [], "not": [], "wef": "1 May 2026", "payouts": ["cumulative", "monthly", "quarterly", "half-yearly", "yearly"], "min": 15000, "multiple": null, "card_amount": 15000, "max_card": 30000000, "unit": "m", "rates": {"general": [{"months": [12, 17], "cumulative": 6.6, "monthly": 6.41, "quarterly": 6.44, "half-yearly": 6.49, "yearly": 6.6, "maturity": 15990, "yield": 6.6}, {"months": [18, 30], "cumulative": 6.85, "monthly": 6.64, "quarterly": 6.68, "half-yearly": 6.74, "yearly": 6.85, "maturity": 16567, "yield": 7.01}, {"months": [31, 60], "cumulative": 7.4, "monthly": 7.16, "quarterly": 7.2, "half-yearly": 7.27, "yearly": 7.4, "maturity": 18038, "yield": 7.87}], "senior": [{"months": [12, 17], "cumulative": 6.95, "monthly": 6.74, "quarterly": 6.78, "half-yearly": 6.83, "yearly": 6.95, "maturity": 16043, "yield": 6.95}, {"months": [18, 30], "cumulative": 7.2, "monthly": 6.97, "quarterly": 7.01, "half-yearly": 7.08, "yearly": 7.2, "maturity": 16649, "yield": 7.37}, {"months": [31, 60], "cumulative": 7.75, "monthly": 7.49, "quarterly": 7.53, "half-yearly": 7.61, "yearly": 7.75, "maturity": 18190, "yield": 8.26}], "trusts": [{"months": [12, 23], "cumulative": 6.8, "monthly": 6.6, "quarterly": 6.63, "half-yearly": 6.69, "yearly": 6.8, "maturity": 16020, "yield": 6.8}, {"months": [24, 35], "cumulative": 7.1, "monthly": 6.88, "quarterly": 6.92, "half-yearly": 6.98, "yearly": 7.1, "maturity": 17206, "yield": 7.35}, {"months": [36, 60], "cumulative": 7.05, "monthly": 6.83, "quarterly": 6.87, "half-yearly": 6.93, "yearly": 7.05, "maturity": 18401, "yield": 7.56}]}, "privileges": [{"type": "senior", "grid": "senior", "profiles": ["individual", "nri"]}]}]}, {"slug": "shriram-finance", "short": "Shriram Finance", "bank": false, "offered": ["individual", "minor", "nri", "nri-minor", "proprietorship", "company", "huf", "aop", "boi", "firm", "trust"], "contact": ["government", "ajp", "local-authority", "llp"], "groups": {"default": "general"}, "schedule": {"method": "monthly-rests", "pay_on": {"monthly": "anniversary", "quarterly": "anniversary", "half-yearly": "anniversary", "yearly": "anniversary"}, "day_count": "actual", "amounts": "days"}, "series": [{"id": "unnati", "name": "Shriram Unnati Fixed Deposit", "norates": false, "only": [], "not": [], "wef": "2 Jul 2026", "payouts": ["cumulative", "monthly", "quarterly", "half-yearly", "yearly"], "min": 5000, "multiple": 1000, "card_amount": 5000, "max_card": 100000000, "unit": "m", "rates": {"general": [{"months": 12, "cumulative": 6.85, "monthly": 6.64, "quarterly": 6.68, "half-yearly": 6.74, "yearly": 6.85, "maturity": 5342, "yield": 6.85}, {"months": [18, 23], "cumulative": 7.05, "monthly": 6.83, "quarterly": 6.87, "half-yearly": 6.93, "yearly": 7.05, "maturity": 5537, "yield": 7.17}, {"months": [24, 35], "cumulative": 7.1, "monthly": 6.88, "quarterly": 6.92, "half-yearly": 6.98, "yearly": 7.1, "maturity": 5735, "yield": 7.35}, {"months": [36, 60], "cumulative": 7.5, "monthly": 7.25, "quarterly": 7.3, "half-yearly": 7.36, "yearly": 7.5, "maturity": 6210, "yield": 8.07}], "senior": [{"months": 12, "cumulative": 7.35, "monthly": 7.11, "quarterly": 7.16, "half-yearly": 7.22, "yearly": 7.35, "maturity": 5367, "yield": 7.35}, {"months": [18, 23], "cumulative": 7.55, "monthly": 7.3, "quarterly": 7.35, "half-yearly": 7.41, "yearly": 7.55, "maturity": 5576, "yield": 7.69}, {"months": [24, 35], "cumulative": 7.6, "monthly": 7.35, "quarterly": 7.39, "half-yearly": 7.46, "yearly": 7.6, "maturity": 5789, "yield": 7.89}, {"months": [36, 60], "cumulative": 8.0, "monthly": 7.72, "quarterly": 7.77, "half-yearly": 7.85, "yearly": 8.0, "maturity": 6298, "yield": 8.66}]}, "privileges": [{"type": "senior", "grid": "senior", "profiles": ["individual", "nri"]}, {"type": "women", "extra": 0.05, "basis": "yearly", "profiles": ["individual", "nri"]}]}]}, {"slug": "mahindra-finance", "short": "Mahindra Finance", "bank": false, "offered": ["individual", "minor", "nri", "proprietorship", "company", "huf", "aop", "boi", "firm", "trust", "llp"], "contact": ["nri-minor"], "groups": {"default": "general"}, "schedule": {"method": "fractional", "pay_on": {"monthly": "month-end", "quarterly": ["03-31", "06-30", "09-30", "12-31"], "half-yearly": ["03-31", "09-30"], "yearly": ["03-31"]}, "day_count": "actual", "amounts": "days"}, "series": [{"id": "regular", "name": "Mahindra Finance Fixed Deposit", "norates": false, "only": [], "not": [], "wef": "22 May 2026", "payouts": ["cumulative", "monthly", "quarterly", "half-yearly", "yearly"], "min": {"cumulative": 5000, "monthly": 50000, "quarterly": 50000, "half-yearly": 25000, "yearly": 25000}, "multiple": 1000, "card_amount": 5000, "max_card": 50000000, "unit": "m", "rates": {"general": [{"months": 12, "cumulative": 6.6, "monthly": 6.4, "quarterly": 6.45, "half-yearly": 6.5, "yearly": 6.6, "maturity": 5330, "yield": 6.6}, {"months": 18, "cumulative": 6.6, "monthly": 6.4, "quarterly": 6.45, "half-yearly": 6.5, "yearly": 6.6, "maturity": 5503, "yield": 6.71}, {"months": 24, "cumulative": 6.85, "monthly": 6.65, "quarterly": 6.7, "half-yearly": 6.75, "yearly": 6.85, "maturity": 5708, "yield": 7.08}, {"months": 30, "cumulative": 6.85, "monthly": 6.65, "quarterly": 6.7, "half-yearly": 6.75, "yearly": 6.85, "maturity": 5901, "yield": 7.21}, {"months": 36, "cumulative": 7.4, "monthly": 7.15, "quarterly": 7.2, "half-yearly": 7.25, "yearly": 7.4, "maturity": 6194, "yield": 7.96}, {"months": 42, "cumulative": 7.4, "monthly": 7.15, "quarterly": 7.2, "half-yearly": 7.25, "yearly": 7.4, "maturity": 6419, "yield": 8.11}, {"months": 48, "cumulative": 7.45, "monthly": 7.2, "quarterly": 7.25, "half-yearly": 7.3, "yearly": 7.45, "maturity": 6665, "yield": 8.32}, {"months": 60, "cumulative": 7.45, "monthly": 7.2, "quarterly": 7.25, "half-yearly": 7.3, "yearly": 7.45, "maturity": 7161, "yield": 8.65}]}, "privileges": [{"type": "senior", "by": [[12, 0.25], [36, 0.35]], "basis": "add", "profiles": ["individual", "nri"]}, {"type": "women", "extra": 0.05, "basis": "add", "profiles": ["individual", "nri"], "from_months": 36}]}]}, {"slug": "icici-home-finance", "short": "ICICI Home Finance", "bank": false, "offered": ["individual", "minor", "nri", "proprietorship", "company", "huf", "aop", "boi", "firm", "trust", "llp"], "contact": [], "groups": {"default": "general"}, "schedule": {"method": "years-months", "pay_on": {"monthly": "month-end", "quarterly": ["03-31", "06-30", "09-30", "12-31"], "yearly": ["03-31"]}, "day_count": "365", "amounts": "days", "inclusive": true, "merge_within": 20}, "series": [{"id": "regular", "name": "ICICI Home Finance Fixed Deposit", "norates": false, "only": [], "not": [], "wef": "6 Jul 2026", "payouts": ["cumulative", "monthly", "quarterly", "yearly"], "min": {"cumulative": 10000, "monthly": 40000, "quarterly": 20000, "yearly": 10000}, "multiple": null, "card_amount": 10000, "max_card": 29999999, "unit": "m", "rates": {"general": [{"months": [12, 23], "cumulative": 6.85, "monthly": 6.6, "quarterly": 6.65, "yearly": 6.85, "maturity": 10685, "yield": 6.75}, {"months": [24, 35], "cumulative": 6.95, "monthly": 6.7, "quarterly": 6.75, "yearly": 6.95, "maturity": 11438, "yield": 7.08}, {"months": [36, 47], "cumulative": 7.1, "monthly": 6.85, "quarterly": 6.9, "yearly": 7.1, "maturity": 12285, "yield": 7.39}, {"months": 39, "cumulative": 7.3, "monthly": 7.05, "quarterly": 7.1, "yearly": 7.3, "special": true, "maturity": 12573, "yield": 7.92}, {"months": 45, "cumulative": 7.35, "monthly": 7.1, "quarterly": 7.15, "yearly": 7.35, "special": true, "maturity": 13047, "yield": 8.13}, {"months": [48, 60], "cumulative": 7.2, "monthly": 6.95, "quarterly": 7.0, "yearly": 7.2, "maturity": 13206, "yield": 7.77}]}, "privileges": [{"type": "senior", "extra": 0.35, "basis": "add", "profiles": ["individual", "nri"]}]}]}, {"slug": "lic-housing-finance", "short": "LIC Housing Finance", "bank": false, "offered": ["individual", "minor", "nri", "proprietorship", "company", "huf", "aop", "boi", "government", "ajp", "local-authority", "firm", "trust", "llp"], "contact": [], "groups": {"default": "general"}, "schedule": {"method": "years-months", "pay_on": {"monthly": ["01-01", "02-01", "03-31", "05-01", "06-01", "07-01", "08-01", "09-01", "10-01", "11-01", "12-01"], "quarterly": ["01-01", "03-31", "07-01", "10-01"], "yearly": ["03-31"]}, "day_count": "actual", "amounts": "days"}, "series": [{"id": "sanchay", "name": "Sanchay Public Deposit", "norates": false, "only": [], "not": ["company", "local-authority"], "wef": "1 Sep 2026", "payouts": ["cumulative", "monthly", "quarterly", "yearly"], "min": {"cumulative": 20000, "monthly": 200000, "quarterly": 200000, "yearly": 20000}, "multiple": {"cumulative": 1000, "monthly": 10000, "quarterly": 10000, "yearly": 1000}, "card_amount": 20000, "max_card": 30000000, "unit": "m", "rates": {"general": [{"months": 12, "cumulative": 6.7, "monthly": 6.5, "quarterly": 6.55, "yearly": 6.7, "maturity": 21340, "yield": 6.7}, {"months": 15, "cumulative": 6.75, "monthly": 6.55, "quarterly": 6.6, "yearly": 6.75, "maturity": 21710, "yield": 6.84}, {"months": 18, "cumulative": 6.85, "monthly": 6.65, "quarterly": 6.65, "yearly": 6.85, "maturity": 22102, "yield": 7.01}, {"months": 24, "cumulative": 6.95, "monthly": 6.75, "quarterly": 6.75, "yearly": 6.95, "maturity": 22877, "yield": 7.19}, {"months": 36, "cumulative": 7.2, "monthly": 6.95, "quarterly": 7.0, "yearly": 7.2, "maturity": 24639, "yield": 7.73}, {"months": 60, "cumulative": 7.35, "monthly": 7.1, "quarterly": 7.15, "yearly": 7.35, "maturity": 28513, "yield": 8.51}]}, "privileges": [{"type": "senior", "extra": 0.25, "basis": "add", "profiles": ["individual", "nri"]}]}, {"id": "green", "name": "Green Deposit", "norates": false, "only": ["individual"], "not": [], "wef": "1 Sep 2026", "payouts": ["cumulative", "monthly", "yearly"], "min": {"cumulative": 20000, "monthly": 200000, "yearly": 20000}, "multiple": {"cumulative": 1000, "monthly": 10000, "yearly": 1000}, "card_amount": 20000, "max_card": 30000000, "unit": "m", "rates": {"general": [{"months": 12, "cumulative": 6.6, "monthly": 6.4, "yearly": 6.6, "maturity": 21320, "yield": 6.6}, {"months": 18, "cumulative": 6.75, "monthly": 6.55, "yearly": 6.75, "maturity": 22071, "yield": 6.9}, {"months": 24, "cumulative": 6.85, "monthly": 6.65, "yearly": 6.85, "maturity": 22834, "yield": 7.08}, {"months": 36, "cumulative": 7.1, "monthly": 6.85, "yearly": 7.1, "maturity": 24570, "yield": 7.62}, {"months": 60, "cumulative": 7.25, "monthly": 7.0, "yearly": 7.25, "maturity": 28380, "yield": 8.38}]}, "privileges": [{"type": "senior", "extra": 0.25, "basis": "add", "profiles": ["individual"]}]}, {"id": "corporate", "name": "Corporate Deposit", "norates": true, "only": ["company", "local-authority"], "not": []}]}, {"slug": "pnb-housing-finance", "short": "PNB Housing Finance", "bank": false, "offered": ["individual", "minor", "nri", "proprietorship", "company", "huf", "aop", "boi", "firm", "trust", "llp"], "contact": ["ajp"], "groups": {"default": "general"}, "schedule": {"method": "years-months", "pay_on": {"monthly": "month-end", "quarterly": ["03-31", "06-30", "09-30", "12-31"], "half-yearly": ["03-31", "09-30"], "yearly": ["03-31"]}, "day_count": "365", "amounts": "days", "inclusive": true, "merge_within": 7}, "series": [{"id": "regular", "name": "PNB Housing Finance Fixed Deposit", "norates": false, "only": [], "not": [], "wef": "23 Jun 2026", "payouts": ["cumulative", "monthly", "quarterly", "half-yearly", "yearly"], "min": 25000, "multiple": null, "card_amount": 25000, "max_card": 50000000, "unit": "m", "rates": {"general": [{"months": [12, 23], "cumulative": 6.7, "monthly": 6.5, "quarterly": 6.54, "half-yearly": 6.59, "yearly": 6.7, "maturity": 26675, "yield": 6.7}, {"months": [24, 35], "cumulative": 6.85, "monthly": 6.64, "quarterly": 6.68, "half-yearly": 6.73, "yearly": 6.85, "maturity": 28542, "yield": 7.08}, {"months": [36, 47], "cumulative": 7.1, "monthly": 6.88, "quarterly": 6.92, "half-yearly": 6.98, "yearly": 7.1, "maturity": 30712, "yield": 7.62}, {"months": [48, 59], "cumulative": 7.1, "monthly": 6.88, "quarterly": 6.92, "half-yearly": 6.98, "yearly": 7.1, "maturity": 32893, "yield": 7.89}, {"months": 60, "cumulative": 7.25, "monthly": 7.02, "quarterly": 7.06, "half-yearly": 7.12, "yearly": 7.25, "maturity": 35475, "yield": 8.38}]}, "privileges": [{"type": "senior", "extra": 0.25, "basis": "add", "profiles": ["individual", "nri"]}]}]}, {"slug": "hdfc-bank", "short": "HDFC Bank", "bank": true, "offered": ["individual", "minor", "nri", "proprietorship", "company", "huf", "aop", "boi", "firm", "trust", "llp"], "contact": ["nri-minor"], "groups": {"default": "general"}, "schedule": {"method": "bank-quarterly", "pay_on": {"monthly": "anniversary", "quarterly": "anniversary"}, "day_count": "actual", "amounts": "days"}, "series": [{"id": "regular", "name": "HDFC Bank Fixed Deposit", "norates": false, "only": [], "not": [], "wef": "19 May 2026", "payouts": ["cumulative", "monthly", "quarterly"], "min": 5000, "multiple": null, "card_amount": 5000, "max_card": 29999999, "unit": "m", "rates": {"general": [{"months": [12, 14], "cumulative": 6.25, "monthly": 6.22, "quarterly": 6.25, "maturity": 5320, "yield": 6.4}, {"months": [15, 17], "cumulative": 6.35, "monthly": 6.32, "quarterly": 6.35, "maturity": 5410, "yield": 6.55}, {"months": [18, 36], "cumulative": 6.45, "monthly": 6.42, "quarterly": 6.45, "maturity": 5504, "yield": 6.72}, {"months": [37, 60], "cumulative": 6.5, "monthly": 6.47, "quarterly": 6.5, "label": "36 months 1 day to 60 months", "maturity": 6068, "yield": 7.11}, {"months": [61, 120], "cumulative": 6.15, "monthly": 6.12, "quarterly": 6.15, "label": "60 months 1 day to 120 months", "maturity": 6785, "yield": 7.14}]}, "privileges": [{"type": "senior", "extra": 0.5, "basis": "quarterly", "profiles": ["individual"]}]}]}, {"slug": "utkarsh-small-finance-bank", "short": "Utkarsh Small Finance Bank", "bank": true, "offered": ["individual", "minor", "proprietorship", "company", "firm", "trust"], "contact": ["huf", "aop", "boi", "government", "ajp", "local-authority", "llp"], "groups": {"default": "general"}, "schedule": {"method": "bank-quarterly", "pay_on": {"monthly": "anniversary", "quarterly": "anniversary"}, "day_count": "actual", "amounts": "fixed", "simple_upto_days": 180}, "series": [{"id": "regular", "name": "Utkarsh Small Finance Bank Fixed Deposit", "norates": false, "only": [], "not": [], "wef": "5 May 2026", "payouts": ["cumulative", "monthly", "quarterly"], "min": 1000, "multiple": null, "card_amount": 1000, "max_card": 29999999, "unit": "d", "rates": {"general": [{"days": [7, 45], "cumulative": 4.0, "monthly": 3.99, "quarterly": 4.0, "maturity": 1001, "yield": 3.98}, {"days": [46, 90], "cumulative": 4.5, "monthly": 4.48, "quarterly": 4.5, "maturity": 1006, "yield": 4.49}, {"days": [91, 180], "cumulative": 5.0, "monthly": 4.98, "quarterly": 5.0, "maturity": 1012, "yield": 5.0}, {"days": [181, 370], "cumulative": 6.0, "monthly": 5.97, "quarterly": 6.0, "maturity": 1029, "yield": 6.04}, {"days": [371, 665], "cumulative": 7.25, "monthly": 7.21, "quarterly": 7.25, "maturity": 1074, "yield": 7.45}, {"days": 666, "cumulative": 8.1, "monthly": 8.05, "quarterly": 8.1, "special": true, "maturity": 1153, "yield": 8.64}, {"days": [667, 729], "cumulative": 7.25, "monthly": 7.21, "quarterly": 7.25, "label": "667 days to 2 years (729 days)", "maturity": 1136, "yield": 7.68}, {"days": [730, 1095], "cumulative": 7.5, "monthly": 7.45, "quarterly": 7.5, "label": "2 years to 3 years", "maturity": 1156, "yield": 8.01}, {"days": [1096, 1460], "cumulative": 7.25, "monthly": 7.21, "quarterly": 7.25, "label": "Above 3 years to less than 4 years", "maturity": 1234, "yield": 8.02}, {"days": [1461, 1826], "cumulative": 7.0, "monthly": 6.96, "quarterly": 7.0, "label": "4 years to 5 years", "maturity": 1311, "yield": 8.0}, {"days": [1827, 3652], "cumulative": 6.75, "monthly": 6.71, "quarterly": 6.75, "label": "Above 5 years to 10 years", "maturity": 1387, "yield": 7.95}], "senior": [{"days": [7, 45], "cumulative": 4.5, "monthly": 4.48, "quarterly": 4.5, "maturity": 1001, "yield": 4.48}, {"days": [46, 90], "cumulative": 5.0, "monthly": 4.98, "quarterly": 5.0, "maturity": 1006, "yield": 4.98}, {"days": [91, 180], "cumulative": 5.5, "monthly": 5.47, "quarterly": 5.5, "maturity": 1013, "yield": 5.5}, {"days": [181, 370], "cumulative": 6.5, "monthly": 6.47, "quarterly": 6.5, "maturity": 1032, "yield": 6.55}, {"days": [371, 665], "cumulative": 7.75, "monthly": 7.7, "quarterly": 7.75, "maturity": 1079, "yield": 7.98}, {"days": 666, "cumulative": 8.25, "monthly": 8.19, "quarterly": 8.25, "special": true, "maturity": 1156, "yield": 8.81}, {"days": [667, 729], "cumulative": 7.75, "monthly": 7.7, "quarterly": 7.75, "label": "667 days to 2 years (729 days)", "maturity": 1126, "yield": 8.24}, {"days": [730, 1095], "cumulative": 8.0, "monthly": 7.95, "quarterly": 8.0, "label": "2 years to 3 years", "maturity": 1166, "yield": 8.58}, {"days": [1096, 1460], "cumulative": 7.75, "monthly": 7.7, "quarterly": 7.75, "label": "Above 3 years to less than 4 years", "maturity": 1251, "yield": 8.63}, {"days": [1461, 1826], "cumulative": 7.5, "monthly": 7.45, "quarterly": 7.5, "label": "4 years to 5 years", "maturity": 1336, "yield": 8.65}, {"days": [1827, 3652], "cumulative": 7.25, "monthly": 7.21, "quarterly": 7.25, "label": "Above 5 years to 10 years", "maturity": 1420, "yield": 8.65}]}, "privileges": [{"type": "senior", "grid": "senior", "profiles": ["individual"]}]}]}], "cos": [{"slug": "bajaj-finance", "short": "Bajaj Finance", "kind": "NBFC", "insured": false, "trust": false, "rating": "Crisil AAA/Stable", "ratings": 2, "href": "../bajaj-finance/index.html"}, {"slug": "shriram-finance", "short": "Shriram Finance", "kind": "NBFC", "insured": false, "trust": false, "rating": "Crisil AAA/Stable", "ratings": 4, "href": "../shriram-finance/index.html"}, {"slug": "mahindra-finance", "short": "Mahindra Finance", "kind": "NBFC", "insured": false, "trust": false, "rating": "Crisil AAA/Stable", "ratings": 2, "href": "../mahindra-finance/index.html"}, {"slug": "icici-home-finance", "short": "ICICI Home Finance", "kind": "Housing Finance Company", "insured": false, "trust": true, "rating": "Crisil AAA/Stable", "ratings": 3, "href": "../icici-home-finance/index.html"}, {"slug": "lic-housing-finance", "short": "LIC Housing Finance", "kind": "Housing Finance Company", "insured": false, "trust": true, "rating": "Crisil AAA/Stable", "ratings": 1, "href": "../lic-housing-finance/index.html"}, {"slug": "pnb-housing-finance", "short": "PNB Housing Finance", "kind": "Housing Finance Company", "insured": false, "trust": true, "rating": "CARE AAA; Stable", "ratings": 2, "href": "../pnb-housing-finance/index.html"}, {"slug": "hdfc-bank", "short": "HDFC Bank", "kind": "Bank", "insured": true, "trust": true, "rating": "CARE AAA; Stable", "ratings": 4, "href": "../hdfc-bank/index.html"}, {"slug": "utkarsh-small-finance-bank", "short": "Utkarsh Small Finance Bank", "kind": "Small Finance Bank", "insured": true, "trust": true, "rating": "FD not rated", "ratings": 0, "href": "../utkarsh-small-finance-bank/index.html"}], "profiles": [["individual", "Individual", "Individuals"], ["minor", "Minor (Through a Guardian)", "Individuals"], ["nri", "NRI", "NRIs"], ["nri-minor", "NRI Minor", "NRIs"], ["huf", "HUF", "HUFs"], ["huf-nri", "NRI HUF", "HUFs"], ["proprietorship", "Sole Proprietorship", "Businesses"], ["firm", "Partnership Firm", "Businesses"], ["llp", "LLP", "Businesses"], ["company", "Company", "Businesses"], ["trust", "Trust", "Trusts and Associations"], ["aop", "Association of Persons (AOP)", "Trusts and Associations"], ["boi", "Body of Individuals (BOI)", "Trusts and Associations"], ["government", "Government Agency", "Government and Others"], ["local-authority", "Local Authority", "Government and Others"], ["ajp", "Artificial Juridical Person", "Government and Others"]], "today": "2026-10-16"};
-  var PAY = {cumulative: 'Cumulative', monthly: 'Monthly', quarterly: 'Quarterly', 'half-yearly': 'Half-Yearly', yearly: 'Yearly'};
+  var PAY = {cumulative: 'At Maturity', monthly: 'Monthly', quarterly: 'Quarterly', 'half-yearly': 'Half-Yearly', yearly: 'Yearly'};
   var EVERY = {monthly: 'a month', quarterly: 'a quarter', 'half-yearly': 'a half-year', yearly: 'a year'};
   var STD = [12, 18, 24, 36, 48, 60];
   var labels = {}, cos = {};
@@ -813,7 +813,7 @@ function fdTarget(sc, target, rate, start, unit, ten, mrate, mn, step) {
       $('count').textContent = list.length + (list.length === 1 ? ' plan' : ' plans') + ' open to ' + pl + ' investors';
       head = '<th scope="col">Company</th><th scope="col">Tenure</th><th scope="col">Payout</th><th scope="col">Interest Rate</th>' +
         (S.pay === 'cumulative' ? '<th scope="col">Effective Yield</th>' : '') + '<th scope="col">Minimum</th>' +
-        (amt ? '<th scope="col">For ' + inr(+S.amt) + '</th>' : '') + '<th scope="col">Rates w.e.f.</th>';
+        (amt ? '<th scope="col">For ' + inr(+S.amt) + '</th>' : '') + '';
       rows = list.map(function (x) {
         var c = cos[x.co];
         return '<tr><td data-label="Company"><a class="fx-co" href="' + href(x) + '">' + c.short + (x.series_name ? ' · ' + x.series_name : '') + '</a>' + badges(c) + '</td>' +
@@ -821,18 +821,18 @@ function fdTarget(sc, target, rate, start, unit, ten, mrate, mn, step) {
           '<td data-label="Interest Rate"><span class="fx-rate">' + x.rate.toFixed(2) + '% p.a.</span>' + x.notes.map(function (n) { return '<span class="fx-x">' + n + '</span>'; }).join('') + '</td>' +
           (S.pay === 'cumulative' ? '<td data-label="Effective Yield">' + (x.yield !== null ? x.yield.toFixed(2) + '%' : '–') + '</td>' : '') +
           '<td data-label="Minimum">' + inr(x.min) + '</td>' + (amt ? '<td data-label="For ' + inr(+S.amt) + '">' + amountFor(x) + '</td>' : '') +
-          '<td data-label="Rates w.e.f.">' + x.wef + '</td></tr>';
+          '</tr>';
       }).join('');
     } else {
       var by = {}, n = {}, order = [];
       list.forEach(function (x) { if (!by[x.co]) { by[x.co] = x; n[x.co] = 0; order.push(x.co); } n[x.co]++; });
       $('count').textContent = order.length + (order.length === 1 ? ' company' : ' companies') + ' with plans open to ' + pl + ' investors';
-      head = '<th scope="col">Company</th><th scope="col">Interest Rate, Up To</th><th scope="col">Plans</th><th scope="col">Rates w.e.f.</th>';
+      head = '<th scope="col">Company</th><th scope="col">Interest Rate, Up To</th><th scope="col">Plans</th>';
       rows = order.map(function (k) {
         var x = by[k], c = cos[k];
         return '<tr><td data-label="Company"><a class="fx-co" href="' + c.href + '?as=' + S.as + '">' + c.short + '</a>' + badges(c) + '</td>' +
           '<td data-label="Interest Rate, Up To">Up to <span class="fx-rate">' + x.rate.toFixed(2) + '% p.a.</span><span class="fx-x">' + x.label + ', ' + PAY[x.payout].toLowerCase() + ', ' + pl + '</span></td>' +
-          '<td data-label="Plans">' + n[k] + '</td><td data-label="Rates w.e.f.">' + x.wef + '</td></tr>';
+          '<td data-label="Plans">' + n[k] + '</td></tr>';
       }).join('');
     }
     $('plans').tHead.innerHTML = '<tr>' + head + '</tr>';
