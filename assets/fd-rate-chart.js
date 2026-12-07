@@ -11,7 +11,7 @@
   var MH = [
     {id: "bajaj-finance", type: "NBFCs FD", name: "Bajaj Finance", short: "Bajaj", s: [[12, 17, 6.60], [18, 30, 6.85], [31, 60, 7.40]]},
     {id: "shriram-finance", type: "NBFCs FD", name: "Shriram Finance", short: "Shriram", s: [[12, 12, 6.85], [18, 23, 7.05], [24, 35, 7.10], [36, 60, 7.50]]},
-    {id: "mahindra-finance", type: "NBFCs FD", name: "Mahindra Finance", short: "Mahindra", s: [[12, 12, 6.60], [18, 18, 6.60], [24, 24, 6.85], [30, 30, 6.85], [36, 36, 7.40], [42, 42, 7.40], [48, 48, 7.45], [60, 60, 7.45]]},
+    {id: "mahindra-finance", type: "NBFCs FD", name: "Mahindra & Mahindra Financial Services Limited", short: "Mahindra", s: [[12, 12, 6.60], [18, 18, 6.60], [24, 24, 6.85], [30, 30, 6.85], [36, 36, 7.40], [42, 42, 7.40], [48, 48, 7.45], [60, 60, 7.45]]},
     {id: "icici-home-finance", type: "Housing Finance FD", name: "ICICI Home Finance", short: "ICICI HF", s: [[12, 23, 6.85], [24, 35, 6.95], [36, 47, 7.10], [48, 60, 7.20]]},
     {id: "lic-housing-finance", type: "Housing Finance FD", name: "LIC Housing Finance", short: "LIC HF", s: [[12, 12, 6.70], [15, 15, 6.75], [18, 18, 6.85], [24, 24, 6.95], [36, 36, 7.20], [60, 60, 7.35]]},
     {id: "pnb-housing-finance", type: "Housing Finance FD", name: "PNB Housing Finance", short: "PNB HF", s: [[12, 23, 6.70], [24, 35, 6.85], [36, 59, 7.10], [60, 60, 7.25]]},

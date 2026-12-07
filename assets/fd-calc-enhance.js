@@ -14,7 +14,7 @@
   document.documentElement.classList.add('cx-js');
 
   /* company badge: short name in a white pill, as in the design */
-  var LOGO = {'bajaj-finance': 'Bajaj Finance', 'shriram-finance': 'Shriram Finance', 'mahindra-finance': 'Mahindra Finance',
+  var LOGO = {'bajaj-finance': 'Bajaj Finance', 'shriram-finance': 'Shriram Finance', 'mahindra-finance': 'Mahindra & Mahindra Financial Services Limited',
     'icici-home-finance': 'ICICI HFC', 'lic-housing-finance': 'LIC HFL', 'pnb-housing-finance': 'PNB Housing',
     'hdfc-bank': 'HDFC Bank', 'utkarsh-small-finance-bank': 'Utkarsh SFB'};
   var coField = $('co').closest('.field'), logo = ce('span', 'cx-logo'); logo.hidden = true;

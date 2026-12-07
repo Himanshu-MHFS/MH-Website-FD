@@ -15,7 +15,7 @@
     ['hdfc-bank', 'HDFC Bank'],
     ['icici-home-finance', 'ICICI Home Finance'],
     ['lic-housing-finance', 'LIC Housing Finance'],
-    ['mahindra-finance', 'Mahindra Finance'],
+    ['mahindra-finance', 'Mahindra & Mahindra Financial Services Limited'],
     ['pnb-housing-finance', 'PNB Housing Finance'],
     ['shriram-finance', 'Shriram Finance'],
     ['utkarsh-small-finance-bank', 'Utkarsh Small Finance Bank']

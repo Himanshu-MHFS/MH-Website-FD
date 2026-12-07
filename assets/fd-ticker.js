@@ -4,7 +4,7 @@
   var RATES = [
     ["USFB", "Utkarsh SFB", "8.10%", "utkarsh-small-finance-bank"],
     ["SF", "Shriram Finance", "7.50%", "shriram-finance"],
-    ["MMF", "Mahindra Finance", "7.45%", "mahindra-finance"],
+    ["MMF", "Mahindra & Mahindra Financial Services Limited", "7.45%", "mahindra-finance"],
     ["BAF", "Bajaj Finance", "7.40%", "bajaj-finance"],
     ["IHF", "ICICI Home Finance", "7.35%", "icici-home-finance"],
     ["LIC", "LIC Housing Finance", "7.35%", "lic-housing-finance"],
