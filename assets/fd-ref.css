@@ -379,3 +379,12 @@ body.fd-ref .fd-soon__cta .btn-secondary:hover{background:rgba(255,255,255,.12);
 /* Footer logo: the dark word 'Money' turned white on the dark footer */
 body.fd-ref footer .sr-logo svg path[fill="#16205B"]{fill:#fff}
 
+
+/* Rates page, phones: the chart's "View as table" scrolls inside its box instead of widening the page */
+body.fd-ref .rc__table .table-wrap{overflow-x:auto;max-width:100%}
+
+/* Phones: a tapped (selected) tab keeps navy with white text, even in its hover state */
+body.fd-ref .ew-tab[aria-selected="true"],body.fd-ref .ew-tab[aria-selected="true"]:hover{background:#16205B;color:#fff}
+/* FD Calculator, phones: Senior Citizen / Woman Depositor wrap instead of running off the panel */
+body.fd-ref .cx-ticks{flex-wrap:wrap}
+

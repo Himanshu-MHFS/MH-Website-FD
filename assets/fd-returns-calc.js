@@ -183,7 +183,7 @@
     el.amtR.value = sliderFromAmt(P); fill(el.amtR);
     el.ten.value = m; el.tenR.value = c.months.indexOf(m); fill(el.tenR);
     el.rate.textContent = r.toFixed(2) + '% p.a. for ' + mLabel(m) + ', ' + PAY[pay].toLowerCase() + ' payout · ' + (pay === 'cumulative' ? 'compounded ' + COMP_LABEL.toLowerCase() : 'no compounding');
-    el.wef.textContent = 'Rates w.e.f. ' + c.wef;
+    if (el.wef) el.wef.textContent = 'Rates w.e.f. ' + c.wef;
     el.link.href = c.href; el.link.textContent = 'View ' + c.name + ' FD';
     var lg = LOGO[c.id], box = root.querySelector('#frc-logo');
     if (lg && box) {
