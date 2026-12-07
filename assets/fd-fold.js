@@ -52,12 +52,14 @@
     if (h) fold(h, kids(sec, h), false);
   });
 
-  /* 2. Bank and company pages: the cards under "About Company" and "About Fixed Deposit".
+  /* 2. Bank and company pages: the cards under "About Company".
         "Documents" (the download tiles) stays open. */
   var aboutCo = document.getElementById('about-company');
+  var aboutFd = document.getElementById('about-fd');
   if (aboutCo) {
     document.querySelectorAll('.uc-card').forEach(function (card) {
       if (!after(aboutCo, card) || card.querySelector('.uc-doc')) return;
+      if (aboutFd && after(aboutFd, card)) return; /* "About Fixed Deposit" cards stay open */
       var h = card.querySelector(':scope > h3');
       if (h) fold(h, kids(card, h), false);
     });
