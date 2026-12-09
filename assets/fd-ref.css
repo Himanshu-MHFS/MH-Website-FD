@@ -205,7 +205,8 @@ body.fd-ref :is(.segmented button,.uc-tabs button,.uc-nav a){border-radius:var(-
 body.fd-ref :is(.segmented button,.uc-tabs button,.uc-nav a):hover{background:var(--fd-app);color:var(--fd-navy)}
 body.fd-ref :is(.segmented button[aria-pressed="true"],.uc-tabs button[aria-selected=true]){background:var(--fd-navy);color:#fff}
 body.fd-ref .brt__tabs button[aria-selected="true"] svg{color:#fff}
-body.fd-ref .brt__tabs button:hover{background:var(--fd-app)}
+body.fd-ref .brt__tabs button:not([aria-selected="true"]):hover{background:#EAECFF;color:var(--fd-navy,#16205B)}
+body.fd-ref .brt__tabs button[aria-selected="true"],body.fd-ref .brt__tabs button[aria-selected="true"]:hover{background:var(--fd-navy,#16205B);color:#fff}
 body.fd-ref :is(.tag,.badge){border-radius:var(--fd-r-pill);background:var(--fd-tint);color:var(--fd-navy);font-weight:500;border:1px solid var(--fd-light)}
 body.fd-ref :is(.tag.cat,.badge.illus,.sr-tagpill){background:var(--fd-tint);color:var(--fd-navy)}
 body.fd-ref .status{border-radius:var(--fd-r-pill)}
@@ -388,3 +389,10 @@ body.fd-ref .ew-tab[aria-selected="true"],body.fd-ref .ew-tab[aria-selected="tru
 /* FD Calculator, phones: Senior Citizen / Woman Depositor wrap instead of running off the panel */
 body.fd-ref .cx-ticks{flex-wrap:wrap}
 
+
+/* FD home intro paragraph: use the full content width */
+body.fd-ref .intro .lede{max-width:none}
+
+/* Bank FD rates tables: "p.a." and a small star after each rate */
+body.fd-ref .br-grp td .pa{font-size:.72em;font-weight:500;color:var(--fd-label,#525F7F);margin-left:1px;white-space:nowrap}
+body.fd-ref .br-grp td .star{font-size:.8em;font-weight:600;line-height:0;margin-left:1px}

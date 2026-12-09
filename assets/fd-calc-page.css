@@ -223,3 +223,16 @@
 .cf-btn:active{transform:translateY(1px)}
 .cf-btn:focus-visible{outline:3px solid var(--cx-navy);outline-offset:2px}
 @media (max-width:520px){.cf-bar{justify-content:stretch}.cf-btn{width:100%;justify-content:center}}
+
+/* interactive donut: hover, focus or click a slice or legend row */
+.cxr__seg{cursor:pointer;transition:stroke-width .15s,opacity .15s}
+.cxr__seg.is-on{stroke-width:34}
+.cxr__seg.is-off{opacity:.35}
+.cxr__lg{cursor:pointer;transition:border-color .15s,background .15s}
+.cxr__lg:hover,.cxr__lg[aria-pressed="true"]{border-color:var(--cx-navy,#16205B);background:#F0F1FF}
+.cxr__lg:focus-visible{outline:2px solid var(--cx-navy,#16205B);outline-offset:2px}
+.cxr__center{pointer-events:none}
+.res .cx-proceed{margin:16px 0 0}.res .cx-proceed .btn{min-width:180px;justify-content:center}
+@media (max-width:600px){.res .cx-proceed .btn{display:flex;width:100%}}
+.res .cx-proceed{display:flex;flex-wrap:wrap;gap:12px}.res .cx-proceed .cx-cf{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:180px}
+@media (max-width:600px){.res .cx-proceed .cx-cf{width:100%}}

@@ -64,3 +64,5 @@
   #fdCards .ncd-card__top .tile.tile--logo{width:104px;height:44px}
   #fdCards .ncd-card__name h4{font-size:19px}
 }
+
+#fdCards .st-yield strong .pa{font-family:var(--font-family-body,Inter,Arial,sans-serif);font-size:14px;font-weight:600;text-transform:none;letter-spacing:0;color:var(--sr-muted,#5A6084)}

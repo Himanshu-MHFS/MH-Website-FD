@@ -73,7 +73,7 @@
   var out = ce('div', 'cxr'); out.setAttribute('aria-hidden', 'true');
   out.innerHTML =
     '<div class="cxr__chart"><div class="cxr__dwrap"><svg viewBox="0 0 180 180"></svg><div class="cxr__center"><b></b><span>total gain</span></div></div>' +
-    '<div class="cxr__legend"><div><i style="background:#16205B"></i><b>Invested Amount</b><small data-k="inv"></small></div><div><i style="background:#FF4A00"></i><b>Est. Returns</b><small data-k="ret"></small></div></div></div>' +
+    '<div class="cxr__legend"><div><i style="background:#16205B"></i><b>Invested Amount</b><small data-k="inv"></small></div><div><i style="background:#FF4A00"></i><b>Total Interest</b><small data-k="ret"></small></div></div></div>' +
     '<div class="cxr__card"><div class="cxr__lbl"></div><div class="cxr__big"></div>' +
     '<dl class="cxr__split"><div><dt>Amount Deposited</dt><dd data-k="dep"></dd></div><div><dt data-k="il"></dt><dd class="is-ret" data-k="int"></dd></div></dl>' +
     '<dl class="cxr__split cxr__split--2"><div><dt data-k="rl"></dt><dd data-k="rt"></dd></div><div><dt data-k="dl"></dt><dd data-k="dt"></dd></div></dl></div>';
@@ -82,6 +82,32 @@
     var c = document.createElementNS(NS, 'circle');
     c.setAttribute('cx', 90); c.setAttribute('cy', 90); c.setAttribute('r', R); c.setAttribute('fill', 'none'); c.setAttribute('stroke', s[1]);
     c.setAttribute('stroke-width', 26); c.setAttribute('transform', 'rotate(-90 90 90)'); svg.appendChild(c); segs.push(c);
+  });
+  /* hover / focus / click on a slice or legend row highlights it and shows its figure in the centre */
+  var cur = {P: 0, I: 0}, on = null, KEYS = ['inv', 'ret'], ctrB = out.querySelector('.cxr__center b'), ctrS = out.querySelector('.cxr__center span');
+  var rows = [].slice.call(out.querySelectorAll('.cxr__legend > div'));
+  out.removeAttribute('aria-hidden'); out.querySelector('.cxr__dwrap').setAttribute('aria-hidden', 'true');
+  function hl(k) {
+    on = k;
+    segs.forEach(function (c, i) { c.classList.toggle('is-on', KEYS[i] === k); c.classList.toggle('is-off', !!k && KEYS[i] !== k); });
+    rows.forEach(function (r, i) { r.setAttribute('aria-pressed', String(KEYS[i] === k)); });
+    if (k === 'inv') { ctrB.textContent = inr(cur.P); ctrS.textContent = 'Invested'; }
+    else if (k === 'ret') { ctrB.textContent = inr(cur.I); ctrS.textContent = 'Total Interest · ' + (cur.P ? cur.I / cur.P * 100 : 0).toFixed(1) + '%'; }
+    else { ctrB.textContent = '+' + (cur.P ? cur.I / cur.P * 100 : 0).toFixed(1) + '%'; ctrS.textContent = 'total gain'; }
+  }
+  segs.forEach(function (c, i) {
+    c.classList.add('cxr__seg');
+    c.addEventListener('mouseenter', function () { hl(KEYS[i]); });
+    c.addEventListener('mouseleave', function () { hl(null); });
+    c.addEventListener('click', function () { hl(on === KEYS[i] ? null : KEYS[i]); });
+  });
+  rows.forEach(function (r, i) {
+    r.classList.add('cxr__lg'); r.setAttribute('role', 'button'); r.tabIndex = 0; r.setAttribute('aria-pressed', 'false');
+    r.addEventListener('mouseenter', function () { hl(KEYS[i]); });
+    r.addEventListener('mouseleave', function () { hl(null); });
+    r.addEventListener('focus', function () { hl(KEYS[i]); });
+    r.addEventListener('blur', function () { hl(null); });
+    r.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hl(on === KEYS[i] ? null : KEYS[i]); } });
   });
   var head = $('rHead'); head.parentNode.insertBefore(out, head.nextSibling);
   var q = function (k) { return out.querySelector('[data-k="' + k + '"]'); };
@@ -95,9 +121,9 @@
     var tot = P + I, f = tot ? I / tot : 0, gap = 2;
     segs[1].setAttribute('stroke-dasharray', Math.max(0, C * f - gap).toFixed(2) + ' ' + C.toFixed(2)); segs[1].setAttribute('stroke-dashoffset', '0');
     segs[0].setAttribute('stroke-dasharray', Math.max(0, C * (1 - f) - gap).toFixed(2) + ' ' + C.toFixed(2)); segs[0].setAttribute('stroke-dashoffset', (-C * f).toFixed(2));
-    out.querySelector('.cxr__center b').textContent = '+' + (P ? I / P * 100 : 0).toFixed(1) + '%';
-    q('inv').textContent = inr(P) + ' · ' + (tot ? P / tot * 100 : 0).toFixed(1) + '%';
-    q('ret').textContent = inr(I) + ' · ' + (tot ? I / tot * 100 : 0).toFixed(1) + '%';
+    cur.P = P; cur.I = I; hl(on);
+    q('inv').textContent = inr(P);
+    q('ret').textContent = inr(I) + ' · ' + (P ? I / P * 100 : 0).toFixed(1) + '%';
     out.querySelector('.cxr__lbl').textContent = labels[2] ? labels[2].textContent : '';
     out.querySelector('.cxr__big').textContent = st[2];
     q('dep').textContent = inr(P); q('int').textContent = st[1];

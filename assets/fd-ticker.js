@@ -45,6 +45,8 @@
     ".fdt__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}" +
     ".fdt__name{font-size:13px;color:var(--sr-text-2,#3B4170);transition:color .15s}" +
     ".fdt__rate{font-family:var(--font-family-display,'Source Serif 4',Georgia,serif);font-size:16px;font-weight:600;color:var(--sr-ink,#0C1240)}" +
+    ".fdt__upto{font-family:Inter,Arial,sans-serif;font-size:11px;font-weight:500;color:var(--sr-muted,#525F7F);margin-right:3px}" +
+    ".fdt__star{font-size:12px;font-weight:600;margin-left:1px;vertical-align:baseline;position:relative;top:-3px;line-height:0}" +
     "@keyframes fdt-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}" +
     "@keyframes fdt-pulse{0%,100%{opacity:1}50%{opacity:.35}}" +
     "@media (max-width:600px){.fdt__label{padding:0 10px}.fdt__label span{display:none}.fdt__item{padding:0 16px}}" +
@@ -78,7 +80,11 @@
         a.appendChild(box);
         a.appendChild(el("span", "fdt__name", r[1]));
       }
-      a.appendChild(el("span", "fdt__rate", r[2]));
+      var rt = el("span", "fdt__rate");
+      rt.appendChild(el("small", "fdt__upto", "Upto "));
+      rt.appendChild(document.createTextNode(r[2]));
+      rt.appendChild(el("sup", "fdt__star", "*"));
+      a.appendChild(rt);
       set.appendChild(a);
     });
     return set;

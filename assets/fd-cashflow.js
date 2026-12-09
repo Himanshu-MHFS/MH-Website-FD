@@ -141,4 +141,20 @@
   bar.className = 'cf-bar'; btn.type = 'button'; btn.className = 'cf-btn';
   btn.innerHTML = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Download Cashflow</span>';
   btn.addEventListener('click', download); bar.appendChild(btn); wrap.parentNode.insertBefore(bar, wrap);
+  /* second button, beside "Proceed": jumps to the Interest Schedule below */
+  var pr = document.querySelector('.cx-proceed'), sh = document.querySelector('#ytab') && document.querySelector('#ytab').closest('section, div.table-wrap');
+  var h2 = tab.closest('.table-wrap') && tab.closest('.table-wrap').previousElementSibling;
+  while (h2 && !/^H[1-6]$/.test(h2.tagName)) h2 = h2.previousElementSibling;
+  if (pr && h2) {
+    var b2 = document.createElement('a');
+    h2.id = h2.id || 'interest-schedule';
+    b2.href = '#' + h2.id; b2.className = 'btn btn-secondary cx-cf';
+    b2.innerHTML = '<span>See Interest Schedule</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>';
+    b2.addEventListener('click', function (e) {
+      e.preventDefault();
+      h2.scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+      h2.setAttribute('tabindex', '-1'); h2.focus({preventScroll: true});
+    });
+    pr.appendChild(b2);
+  }
 })();
